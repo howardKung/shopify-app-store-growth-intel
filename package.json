@@ -1,0 +1,23 @@
+{
+  "name": "shopify-app-store-growth-intel",
+  "version": "1.0.0",
+  "description": "2026 Shopify Niche Opportunity & Gap Intelligence Engine — Zero-PII market gap and developer neglect signal detector using native Node.js 22 fetch.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/compliance.test.mjs",
+    "scan:sample": "node src/cli.mjs --sample",
+    "scan:top50": "node src/cli.mjs --top50",
+    "report": "node src/reportGenerator.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "shopify-app-store",
+    "market-intelligence",
+    "saas-opportunities",
+    "zero-pii",
+    "nodejs"
+  ],
+  "license": "MIT"
+}

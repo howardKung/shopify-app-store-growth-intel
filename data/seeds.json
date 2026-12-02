@@ -1,0 +1,49 @@
+{
+  "description": "High-hit Shopify App Store categories and verified seed handles for rapid Stage 1 & Stage 2 gap intelligence scanning.",
+  "verifiedSeedSlugs": [
+    "whatflow",
+    "spocket",
+    "rapi",
+    "ultimate-sales-boost",
+    "correios-sedex-pac",
+    "aftersell",
+    "reconvert-upsell-cross-sell",
+    "shiprocket",
+    "shippo",
+    "veeqo",
+    "shipstation",
+    "starshipit",
+    "ezyslips-order-processing-made-easy",
+    "shiphero",
+    "route",
+    "whatsapp-chat-button",
+    "helpdesk",
+    "ali-orders-by-fireapps",
+    "sihi-dropshipping-fulfillment",
+    "billbee-de",
+    "skydropx-pro",
+    "myparcel-nl-1"
+  ],
+  "sampleCategories": [
+    "https://apps.shopify.com/categories/orders-and-shipping-shipping-solutions-shipping/all",
+    "https://apps.shopify.com/categories/orders-and-shipping-shipping-solutions-shipping/all?page=2",
+    "https://apps.shopify.com/categories/finding-products-sourcing-options-dropshipping/all?page=2",
+    "https://apps.shopify.com/categories/store-management"
+  ],
+  "top50Categories": [
+    "https://apps.shopify.com/categories/orders-and-shipping-shipping-solutions-shipping/all",
+    "https://apps.shopify.com/categories/orders-and-shipping-shipping-solutions-shipping/all?page=2",
+    "https://apps.shopify.com/categories/orders-and-shipping-shipping-solutions-shipping/all?page=3",
+    "https://apps.shopify.com/categories/orders-and-shipping",
+    "https://apps.shopify.com/categories/finding-products-sourcing-options-dropshipping",
+    "https://apps.shopify.com/categories/finding-products-sourcing-options-dropshipping/all?page=2",
+    "https://apps.shopify.com/categories/finding-products-sourcing-options-dropshipping/all?page=3",
+    "https://apps.shopify.com/categories/store-management",
+    "https://apps.shopify.com/categories/marketing-and-conversion-upsell-and-bundles",
+    "https://apps.shopify.com/categories/marketing-and-conversion-marketing-email-marketing",
+    "https://apps.shopify.com/categories/marketing-and-conversion-social-trust-product-reviews/all?page=2",
+    "https://apps.shopify.com/categories/store-design-site-optimization-seo/all?page=2",
+    "https://apps.shopify.com/categories/store-design-internationalization-currency-and-translation/all?page=2",
+    "https://apps.shopify.com/categories/sales-channels-selling-online-marketplaces/all"
+  ]
+}
