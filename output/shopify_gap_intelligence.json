@@ -1,6 +1,6 @@
 {
   "reportTitle": "2026 Shopify Niche Opportunity & Gap Intelligence Report",
-  "generatedAt": "2026-12-02T08:29:07.372Z",
+  "generatedAt": "2026-12-06T12:49:27.597Z",
   "mode": "top50",
   "compliance": {
     "zeroPii": true,
@@ -11,8 +11,8 @@
   },
   "scanSummary": {
     "candidatesEvaluated": 43,
-    "qualifyingAppsCount": 21,
-    "rejectedCount": 22,
+    "qualifyingAppsCount": 19,
+    "rejectedCount": 24,
     "stage1Criteria": "Paid monthly plan ($X/mo) AND ratingCount >= 30 AND ratingValue <= 4.4"
   },
   "apps": [
@@ -23,7 +23,7 @@
       "developerName": "Shopify",
       "category": "Marketplaces",
       "ratingValue": 4.2,
-      "ratingCount": 2167,
+      "ratingCount": 2175,
       "hasFreePlan": false,
       "paidPricesMonthly": [
         99
@@ -43,8 +43,8 @@
       },
       "reviewMetrics": {
         "sampledNegReviews": 50,
-        "neg30d": 5,
-        "neg180d": 43,
+        "neg30d": 4,
+        "neg180d": 42,
         "unrepliedCount": 50,
         "unrepliedRatePct": 100,
         "lastDevReplyDate": null,
@@ -85,7 +85,7 @@
         "pricingGapWindow": "Incumbent starts at $99/mo (up to $99/mo); sweet spot wedge at $54/mo flat.",
         "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "whatsapp-chat-button",
@@ -94,7 +94,7 @@
       "developerName": "SuperLemon App",
       "category": "Abandoned cart",
       "ratingValue": 3.5,
-      "ratingCount": 344,
+      "ratingCount": 343,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         9.99,
@@ -106,47 +106,49 @@
       "pricingSummary": "Free plan + $9.99–$29.99/mo",
       "builtForShopify": true,
       "discoverySource": "seed",
-      "opportunityScore": 82,
+      "opportunityScore": 78,
       "scoreBreakdown": {
         "demandMonetization": 22,
         "dissatisfactionSeverity": 15,
-        "developerNeglect": 25,
-        "veteranUrgency": 20
+        "developerNeglect": 22,
+        "veteranUrgency": 19
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 50,
         "neg30d": 0,
         "neg180d": 1,
-        "unrepliedCount": 20,
-        "unrepliedRatePct": 100,
-        "lastDevReplyDate": null,
-        "daysSinceLastDevReply": 999,
-        "veteranChurnCount": 11,
-        "veteranChurnRatePct": 55,
+        "unrepliedCount": 41,
+        "unrepliedRatePct": 82,
+        "lastDevReplyDate": "2023-09-07",
+        "daysSinceLastDevReply": 1186,
+        "veteranChurnCount": 26,
+        "veteranChurnRatePct": 52,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
             "tag": "Unresponsive Support",
-            "count": 9,
-            "sharePct": 45
+            "count": 31,
+            "sharePct": 62
           },
           {
             "tag": "Pricing Hike / Billing Shock",
-            "count": 7,
-            "sharePct": 35
+            "count": 18,
+            "sharePct": 36
           },
           {
-            "tag": "General Product Friction",
-            "count": 6,
-            "sharePct": 30
+            "tag": "Buggy Sync / Integration",
+            "count": 16,
+            "sharePct": 32
           }
         ],
         "painTagCounts": {
-          "Pricing Hike / Billing Shock": 7,
-          "Unresponsive Support": 9,
-          "Buggy Sync / Integration": 5,
-          "Missing Export / Core Feature": 4,
-          "General Product Friction": 6
+          "Pricing Hike / Billing Shock": 18,
+          "Unresponsive Support": 31,
+          "Buggy Sync / Integration": 16,
+          "Missing Export / Core Feature": 14,
+          "General Product Friction": 8,
+          "Broken After Theme Update": 9,
+          "Performance / Store Lag": 1
         }
       },
       "mvpRecommendation": {
@@ -155,7 +157,7 @@
         "pricingGapWindow": "Incumbent starts at $9.99/mo (up to $29.99/mo); sweet spot wedge at $9/mo flat.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "correios-sedex-pac",
@@ -185,37 +187,37 @@
         "veteranUrgency": 19
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 21,
         "neg30d": 0,
         "neg180d": 0,
-        "unrepliedCount": 20,
+        "unrepliedCount": 21,
         "unrepliedRatePct": 100,
         "lastDevReplyDate": null,
         "daysSinceLastDevReply": 999,
-        "veteranChurnCount": 9,
-        "veteranChurnRatePct": 45,
+        "veteranChurnCount": 10,
+        "veteranChurnRatePct": 47.6,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
             "tag": "Unresponsive Support",
             "count": 15,
-            "sharePct": 75
+            "sharePct": 71.4
           },
           {
             "tag": "Missing Export / Core Feature",
-            "count": 11,
-            "sharePct": 55
+            "count": 12,
+            "sharePct": 57.1
           },
           {
             "tag": "Buggy Sync / Integration",
             "count": 6,
-            "sharePct": 30
+            "sharePct": 28.6
           }
         ],
         "painTagCounts": {
           "Unresponsive Support": 15,
           "Buggy Sync / Integration": 6,
-          "Missing Export / Core Feature": 11,
+          "Missing Export / Core Feature": 12,
           "General Product Friction": 4,
           "Pricing Hike / Billing Shock": 1,
           "Performance / Store Lag": 2
@@ -227,7 +229,7 @@
         "pricingGapWindow": "Incumbent starts at $9.99/mo (up to $54.99/mo); sweet spot wedge at $9/mo flat.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "easyship",
@@ -236,7 +238,7 @@
       "developerName": "Easyship",
       "category": "Shipping",
       "ratingValue": 4.1,
-      "ratingCount": 424,
+      "ratingCount": 425,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         29,
@@ -253,20 +255,20 @@
       "opportunityScore": 76,
       "scoreBreakdown": {
         "demandMonetization": 28,
-        "dissatisfactionSeverity": 14,
+        "dissatisfactionSeverity": 16,
         "developerNeglect": 23,
-        "veteranUrgency": 11
+        "veteranUrgency": 9
       },
       "reviewMetrics": {
         "sampledNegReviews": 50,
-        "neg30d": 3,
-        "neg180d": 7,
+        "neg30d": 4,
+        "neg180d": 8,
         "unrepliedCount": 42,
         "unrepliedRatePct": 84,
         "lastDevReplyDate": "2025-10-07",
-        "daysSinceLastDevReply": 421,
-        "veteranChurnCount": 5,
-        "veteranChurnRatePct": 10,
+        "daysSinceLastDevReply": 425,
+        "veteranChurnCount": 4,
+        "veteranChurnRatePct": 8,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
@@ -275,22 +277,22 @@
             "sharePct": 66
           },
           {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 27,
-            "sharePct": 54
+            "tag": "Unresponsive Support",
+            "count": 28,
+            "sharePct": 56
           },
           {
-            "tag": "Unresponsive Support",
+            "tag": "Pricing Hike / Billing Shock",
             "count": 27,
             "sharePct": 54
           }
         ],
         "painTagCounts": {
           "Pricing Hike / Billing Shock": 27,
-          "Broken After Theme Update": 5,
-          "Unresponsive Support": 27,
+          "Unresponsive Support": 28,
           "Buggy Sync / Integration": 33,
-          "Missing Export / Core Feature": 15,
+          "Missing Export / Core Feature": 16,
+          "Broken After Theme Update": 5,
           "Performance / Store Lag": 6,
           "General Product Friction": 7
         }
@@ -301,7 +303,7 @@
         "pricingGapWindow": "Incumbent starts at $29/mo (up to $199/mo); sweet spot wedge at $22/mo flat.",
         "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "whatflow",
@@ -310,7 +312,7 @@
       "developerName": "Scrptble",
       "category": "Chat",
       "ratingValue": 4.1,
-      "ratingCount": 385,
+      "ratingCount": 380,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         4.99,
@@ -325,47 +327,48 @@
       "pricingSummary": "Free plan + $4.99–$49.99/mo",
       "builtForShopify": true,
       "discoverySource": "seed",
-      "opportunityScore": 73,
+      "opportunityScore": 72,
       "scoreBreakdown": {
-        "demandMonetization": 26,
+        "demandMonetization": 25,
         "dissatisfactionSeverity": 16,
-        "developerNeglect": 18,
-        "veteranUrgency": 13
+        "developerNeglect": 16,
+        "veteranUrgency": 15
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 50,
         "neg30d": 6,
-        "neg180d": 13,
-        "unrepliedCount": 17,
-        "unrepliedRatePct": 85,
+        "neg180d": 12,
+        "unrepliedCount": 36,
+        "unrepliedRatePct": 72,
         "lastDevReplyDate": "2026-08-26",
-        "daysSinceLastDevReply": 98,
-        "veteranChurnCount": 5,
-        "veteranChurnRatePct": 25,
+        "daysSinceLastDevReply": 102,
+        "veteranChurnCount": 7,
+        "veteranChurnRatePct": 14,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
             "tag": "General Product Friction",
-            "count": 11,
-            "sharePct": 55
+            "count": 23,
+            "sharePct": 46
           },
           {
             "tag": "Buggy Sync / Integration",
-            "count": 5,
-            "sharePct": 25
+            "count": 16,
+            "sharePct": 32
           },
           {
             "tag": "Unresponsive Support",
-            "count": 5,
-            "sharePct": 25
+            "count": 10,
+            "sharePct": 20
           }
         ],
         "painTagCounts": {
-          "General Product Friction": 11,
-          "Pricing Hike / Billing Shock": 3,
-          "Buggy Sync / Integration": 5,
-          "Missing Export / Core Feature": 2,
-          "Unresponsive Support": 5
+          "General Product Friction": 23,
+          "Pricing Hike / Billing Shock": 7,
+          "Buggy Sync / Integration": 16,
+          "Missing Export / Core Feature": 7,
+          "Unresponsive Support": 10,
+          "Broken After Theme Update": 1
         }
       },
       "mvpRecommendation": {
@@ -374,7 +377,7 @@
         "pricingGapWindow": "Incumbent entry is $4.99/mo with usage/feature upsells up to $49.99/mo; undercut mid-tier bloat at $9/mo all-inclusive.",
         "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "shiprocket",
@@ -383,7 +386,7 @@
       "developerName": "Shiprocket - Shipping in India",
       "category": "Shipping",
       "ratingValue": 3.9,
-      "ratingCount": 651,
+      "ratingCount": 649,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         3,
@@ -394,50 +397,51 @@
       "maxPaidPriceMonthly": 9,
       "paidPlanCount": 3,
       "pricingSummary": "Free plan + $3–$9/mo",
-      "builtForShopify": false,
+      "builtForShopify": true,
       "discoverySource": "seed",
-      "opportunityScore": 65,
+      "opportunityScore": 70,
       "scoreBreakdown": {
         "demandMonetization": 21,
         "dissatisfactionSeverity": 17,
-        "developerNeglect": 17,
-        "veteranUrgency": 10
+        "developerNeglect": 16,
+        "veteranUrgency": 16
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 50,
         "neg30d": 2,
         "neg180d": 12,
-        "unrepliedCount": 16,
-        "unrepliedRatePct": 80,
+        "unrepliedCount": 36,
+        "unrepliedRatePct": 72,
         "lastDevReplyDate": "2026-08-19",
-        "daysSinceLastDevReply": 105,
-        "veteranChurnCount": 4,
-        "veteranChurnRatePct": 20,
+        "daysSinceLastDevReply": 109,
+        "veteranChurnCount": 8,
+        "veteranChurnRatePct": 16,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
-            "tag": "General Product Friction",
-            "count": 9,
-            "sharePct": 45
-          },
-          {
             "tag": "Unresponsive Support",
-            "count": 7,
-            "sharePct": 35
+            "count": 22,
+            "sharePct": 44
           },
           {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 6,
-            "sharePct": 30
+            "tag": "General Product Friction",
+            "count": 18,
+            "sharePct": 36
+          },
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 17,
+            "sharePct": 34
           }
         ],
         "painTagCounts": {
-          "Pricing Hike / Billing Shock": 6,
-          "Unresponsive Support": 7,
-          "Buggy Sync / Integration": 5,
-          "Missing Export / Core Feature": 3,
-          "General Product Friction": 9,
-          "Broken After Theme Update": 4
+          "Pricing Hike / Billing Shock": 15,
+          "Unresponsive Support": 22,
+          "Buggy Sync / Integration": 17,
+          "Missing Export / Core Feature": 10,
+          "General Product Friction": 18,
+          "Broken After Theme Update": 7,
+          "Performance / Store Lag": 5
         }
       },
       "mvpRecommendation": {
@@ -446,7 +450,227 @@
         "pricingGapWindow": "Incumbent entry is $3/mo with usage/feature upsells up to $9/mo; undercut mid-tier bloat at $9/mo all-inclusive.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "spocket",
+      "appName": "Spocket: US & EU Dropshipping",
+      "appUrl": "https://apps.shopify.com/spocket",
+      "developerName": "Spocket",
+      "category": "Dropshipping",
+      "ratingValue": 3.5,
+      "ratingCount": 618,
+      "hasFreePlan": true,
+      "paidPricesMonthly": [
+        39.99,
+        59.99,
+        99.99
+      ],
+      "minPaidPriceMonthly": 39.99,
+      "maxPaidPriceMonthly": 99.99,
+      "paidPlanCount": 3,
+      "pricingSummary": "Free plan + $39.99–$99.99/mo",
+      "builtForShopify": false,
+      "discoverySource": "seed",
+      "opportunityScore": 66,
+      "scoreBreakdown": {
+        "demandMonetization": 29,
+        "dissatisfactionSeverity": 22,
+        "developerNeglect": 11,
+        "veteranUrgency": 4
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 50,
+        "neg30d": 2,
+        "neg180d": 10,
+        "unrepliedCount": 35,
+        "unrepliedRatePct": 70,
+        "lastDevReplyDate": "2026-11-30",
+        "daysSinceLastDevReply": 6,
+        "veteranChurnCount": 2,
+        "veteranChurnRatePct": 4,
+        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "topPainTags": [
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 37,
+            "sharePct": 74
+          },
+          {
+            "tag": "Unresponsive Support",
+            "count": 26,
+            "sharePct": 52
+          },
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 14,
+            "sharePct": 28
+          }
+        ],
+        "painTagCounts": {
+          "Pricing Hike / Billing Shock": 37,
+          "Unresponsive Support": 26,
+          "Buggy Sync / Integration": 14,
+          "Missing Export / Core Feature": 12,
+          "General Product Friction": 8,
+          "Broken After Theme Update": 9,
+          "Performance / Store Lag": 5
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Pricing Hike / Billing Shock",
+        "suggestedEntryPriceMonthly": 22,
+        "pricingGapWindow": "Incumbent starts at $39.99/mo (up to $99.99/mo); sweet spot wedge at $22/mo flat.",
+        "mvpWedge": "Launch flat-rate \"$22/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "shipstation",
+      "appName": "ShipStation Orders & Inventory",
+      "appUrl": "https://apps.shopify.com/shipstation",
+      "developerName": "ShipStation",
+      "category": "Shipping",
+      "ratingValue": 4.3,
+      "ratingCount": 708,
+      "hasFreePlan": false,
+      "paidPricesMonthly": [
+        14.99,
+        29.99,
+        349.99
+      ],
+      "minPaidPriceMonthly": 14.99,
+      "maxPaidPriceMonthly": 349.99,
+      "paidPlanCount": 3,
+      "pricingSummary": "$14.99–$349.99/mo",
+      "builtForShopify": true,
+      "discoverySource": "seed",
+      "opportunityScore": 66,
+      "scoreBreakdown": {
+        "demandMonetization": 29,
+        "dissatisfactionSeverity": 4,
+        "developerNeglect": 16,
+        "veteranUrgency": 17
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 50,
+        "neg30d": 0,
+        "neg180d": 5,
+        "unrepliedCount": 37,
+        "unrepliedRatePct": 74,
+        "lastDevReplyDate": "2026-09-18",
+        "daysSinceLastDevReply": 79,
+        "veteranChurnCount": 13,
+        "veteranChurnRatePct": 26,
+        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "topPainTags": [
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 33,
+            "sharePct": 66
+          },
+          {
+            "tag": "Unresponsive Support",
+            "count": 30,
+            "sharePct": 60
+          },
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 26,
+            "sharePct": 52
+          }
+        ],
+        "painTagCounts": {
+          "Broken After Theme Update": 4,
+          "Buggy Sync / Integration": 33,
+          "Missing Export / Core Feature": 19,
+          "Unresponsive Support": 30,
+          "General Product Friction": 4,
+          "Performance / Store Lag": 4,
+          "Pricing Hike / Billing Shock": 26
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Buggy Sync / Integration",
+        "suggestedEntryPriceMonthly": 11,
+        "pricingGapWindow": "Incumbent starts at $14.99/mo (up to $349.99/mo); sweet spot wedge at $11/mo flat.",
+        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "helpdesk",
+      "appName": "Gorgias: AI Agent & Helpdesk",
+      "appUrl": "https://apps.shopify.com/helpdesk",
+      "developerName": "Gorgias Inc.",
+      "category": "Helpdesk",
+      "ratingValue": 4.3,
+      "ratingCount": 708,
+      "hasFreePlan": false,
+      "paidPricesMonthly": [
+        10,
+        60,
+        360,
+        900
+      ],
+      "minPaidPriceMonthly": 10,
+      "maxPaidPriceMonthly": 900,
+      "paidPlanCount": 4,
+      "pricingSummary": "$10–$900/mo",
+      "builtForShopify": true,
+      "discoverySource": "seed",
+      "opportunityScore": 65,
+      "scoreBreakdown": {
+        "demandMonetization": 29,
+        "dissatisfactionSeverity": 5,
+        "developerNeglect": 15,
+        "veteranUrgency": 16
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 50,
+        "neg30d": 0,
+        "neg180d": 8,
+        "unrepliedCount": 34,
+        "unrepliedRatePct": 68,
+        "lastDevReplyDate": "2026-09-29",
+        "daysSinceLastDevReply": 68,
+        "veteranChurnCount": 11,
+        "veteranChurnRatePct": 22,
+        "abandonmentSignal": "HIGH_NEGLECT",
+        "topPainTags": [
+          {
+            "tag": "Unresponsive Support",
+            "count": 38,
+            "sharePct": 76
+          },
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 25,
+            "sharePct": 50
+          },
+          {
+            "tag": "Missing Export / Core Feature",
+            "count": 19,
+            "sharePct": 38
+          }
+        ],
+        "painTagCounts": {
+          "Pricing Hike / Billing Shock": 25,
+          "Unresponsive Support": 38,
+          "Broken After Theme Update": 6,
+          "Buggy Sync / Integration": 13,
+          "Missing Export / Core Feature": 19,
+          "General Product Friction": 6,
+          "Performance / Store Lag": 2
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Unresponsive Support",
+        "suggestedEntryPriceMonthly": 9,
+        "pricingGapWindow": "Incumbent starts at $10/mo (up to $900/mo); sweet spot wedge at $9/mo flat.",
+        "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "live-chat-and-cloud-api",
@@ -455,7 +679,7 @@
       "developerName": "Pushdaddy",
       "category": "Abandoned cart",
       "ratingValue": 4.3,
-      "ratingCount": 938,
+      "ratingCount": 932,
       "hasFreePlan": false,
       "paidPricesMonthly": [
         2.99
@@ -480,7 +704,7 @@
         "unrepliedCount": 48,
         "unrepliedRatePct": 96,
         "lastDevReplyDate": "2024-11-15",
-        "daysSinceLastDevReply": 747,
+        "daysSinceLastDevReply": 751,
         "veteranChurnCount": 12,
         "veteranChurnRatePct": 24,
         "abandonmentSignal": "CRITICAL_ABANDONED",
@@ -517,80 +741,7 @@
         "pricingGapWindow": "Incumbent entry is $2.99/mo with usage/feature upsells up to $2.99/mo; undercut mid-tier bloat at $9/mo all-inclusive.",
         "mvpWedge": "Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
-    },
-    {
-      "slug": "spocket",
-      "appName": "Spocket: US & EU Dropshipping",
-      "appUrl": "https://apps.shopify.com/spocket",
-      "developerName": "Spocket",
-      "category": "Dropshipping",
-      "ratingValue": 3.6,
-      "ratingCount": 626,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        39.99,
-        59.99,
-        99.99
-      ],
-      "minPaidPriceMonthly": 39.99,
-      "maxPaidPriceMonthly": 99.99,
-      "paidPlanCount": 3,
-      "pricingSummary": "Free plan + $39.99–$99.99/mo",
-      "builtForShopify": false,
-      "discoverySource": "seed",
-      "opportunityScore": 63,
-      "scoreBreakdown": {
-        "demandMonetization": 29,
-        "dissatisfactionSeverity": 20,
-        "developerNeglect": 11,
-        "veteranUrgency": 3
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 20,
-        "neg30d": 2,
-        "neg180d": 10,
-        "unrepliedCount": 14,
-        "unrepliedRatePct": 70,
-        "lastDevReplyDate": "2026-11-30",
-        "daysSinceLastDevReply": 2,
-        "veteranChurnCount": 1,
-        "veteranChurnRatePct": 5,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 16,
-            "sharePct": 80
-          },
-          {
-            "tag": "Unresponsive Support",
-            "count": 12,
-            "sharePct": 60
-          },
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 7,
-            "sharePct": 35
-          }
-        ],
-        "painTagCounts": {
-          "Pricing Hike / Billing Shock": 16,
-          "Unresponsive Support": 12,
-          "Buggy Sync / Integration": 7,
-          "Missing Export / Core Feature": 5,
-          "General Product Friction": 2,
-          "Broken After Theme Update": 4,
-          "Performance / Store Lag": 2
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Pricing Hike / Billing Shock",
-        "suggestedEntryPriceMonthly": 22,
-        "pricingGapWindow": "Incumbent starts at $39.99/mo (up to $99.99/mo); sweet spot wedge at $22/mo flat.",
-        "mvpWedge": "Launch flat-rate \"$22/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
-      },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "frenet-7",
@@ -599,7 +750,7 @@
       "developerName": "Frenet",
       "category": "Shipping",
       "ratingValue": 4.4,
-      "ratingCount": 107,
+      "ratingCount": 106,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         19,
@@ -626,7 +777,7 @@
         "unrepliedCount": 14,
         "unrepliedRatePct": 73.7,
         "lastDevReplyDate": "2025-03-19",
-        "daysSinceLastDevReply": 623,
+        "daysSinceLastDevReply": 627,
         "veteranChurnCount": 6,
         "veteranChurnRatePct": 31.6,
         "abandonmentSignal": "CRITICAL_ABANDONED",
@@ -663,7 +814,7 @@
         "pricingGapWindow": "Incumbent starts at $19/mo (up to $129/mo); sweet spot wedge at $14/mo flat.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "freightcom-delivery",
@@ -699,7 +850,7 @@
         "unrepliedCount": 13,
         "unrepliedRatePct": 68.4,
         "lastDevReplyDate": "2025-09-26",
-        "daysSinceLastDevReply": 432,
+        "daysSinceLastDevReply": 436,
         "veteranChurnCount": 6,
         "veteranChurnRatePct": 31.6,
         "abandonmentSignal": "CRITICAL_ABANDONED",
@@ -735,153 +886,7 @@
         "pricingGapWindow": "Incumbent starts at $9.99/mo (up to $30/mo); sweet spot wedge at $9/mo flat.",
         "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
-    },
-    {
-      "slug": "helpdesk",
-      "appName": "Gorgias: AI Agent & Helpdesk",
-      "appUrl": "https://apps.shopify.com/helpdesk",
-      "developerName": "Gorgias Inc.",
-      "category": "Helpdesk",
-      "ratingValue": 4.3,
-      "ratingCount": 709,
-      "hasFreePlan": false,
-      "paidPricesMonthly": [
-        10,
-        60,
-        360,
-        900
-      ],
-      "minPaidPriceMonthly": 10,
-      "maxPaidPriceMonthly": 900,
-      "paidPlanCount": 4,
-      "pricingSummary": "$10–$900/mo",
-      "builtForShopify": true,
-      "discoverySource": "seed",
-      "opportunityScore": 60,
-      "scoreBreakdown": {
-        "demandMonetization": 29,
-        "dissatisfactionSeverity": 5,
-        "developerNeglect": 16,
-        "veteranUrgency": 10
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 20,
-        "neg30d": 0,
-        "neg180d": 8,
-        "unrepliedCount": 14,
-        "unrepliedRatePct": 70,
-        "lastDevReplyDate": "2026-09-29",
-        "daysSinceLastDevReply": 64,
-        "veteranChurnCount": 4,
-        "veteranChurnRatePct": 20,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Unresponsive Support",
-            "count": 18,
-            "sharePct": 90
-          },
-          {
-            "tag": "Missing Export / Core Feature",
-            "count": 10,
-            "sharePct": 50
-          },
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 8,
-            "sharePct": 40
-          }
-        ],
-        "painTagCounts": {
-          "Pricing Hike / Billing Shock": 8,
-          "Unresponsive Support": 18,
-          "Broken After Theme Update": 2,
-          "Buggy Sync / Integration": 7,
-          "Missing Export / Core Feature": 10,
-          "General Product Friction": 2
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Unresponsive Support",
-        "suggestedEntryPriceMonthly": 9,
-        "pricingGapWindow": "Incumbent starts at $10/mo (up to $900/mo); sweet spot wedge at $9/mo flat.",
-        "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
-      },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
-    },
-    {
-      "slug": "shipstation",
-      "appName": "ShipStation Orders & Inventory",
-      "appUrl": "https://apps.shopify.com/shipstation",
-      "developerName": "ShipStation",
-      "category": "Shipping",
-      "ratingValue": 4.3,
-      "ratingCount": 710,
-      "hasFreePlan": false,
-      "paidPricesMonthly": [
-        14.99,
-        29.99,
-        349.99
-      ],
-      "minPaidPriceMonthly": 14.99,
-      "maxPaidPriceMonthly": 349.99,
-      "paidPlanCount": 3,
-      "pricingSummary": "$14.99–$349.99/mo",
-      "builtForShopify": true,
-      "discoverySource": "seed",
-      "opportunityScore": 59,
-      "scoreBreakdown": {
-        "demandMonetization": 29,
-        "dissatisfactionSeverity": 4,
-        "developerNeglect": 16,
-        "veteranUrgency": 10
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 20,
-        "neg30d": 0,
-        "neg180d": 5,
-        "unrepliedCount": 15,
-        "unrepliedRatePct": 75,
-        "lastDevReplyDate": "2026-09-18",
-        "daysSinceLastDevReply": 75,
-        "veteranChurnCount": 4,
-        "veteranChurnRatePct": 20,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 12,
-            "sharePct": 60
-          },
-          {
-            "tag": "Unresponsive Support",
-            "count": 10,
-            "sharePct": 50
-          },
-          {
-            "tag": "Missing Export / Core Feature",
-            "count": 8,
-            "sharePct": 40
-          }
-        ],
-        "painTagCounts": {
-          "Broken After Theme Update": 1,
-          "Buggy Sync / Integration": 12,
-          "Missing Export / Core Feature": 8,
-          "Unresponsive Support": 10,
-          "General Product Friction": 3,
-          "Performance / Store Lag": 2,
-          "Pricing Hike / Billing Shock": 7
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Buggy Sync / Integration",
-        "suggestedEntryPriceMonthly": 11,
-        "pricingGapWindow": "Incumbent starts at $14.99/mo (up to $349.99/mo); sweet spot wedge at $11/mo flat.",
-        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
-      },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "starshipit",
@@ -890,7 +895,7 @@
       "developerName": "Starshipit",
       "category": "Shipping",
       "ratingValue": 3.9,
-      "ratingCount": 211,
+      "ratingCount": 212,
       "hasFreePlan": false,
       "paidPricesMonthly": [
         35,
@@ -904,49 +909,49 @@
       "pricingSummary": "$35–$385/mo",
       "builtForShopify": false,
       "discoverySource": "seed",
-      "opportunityScore": 55,
+      "opportunityScore": 60,
       "scoreBreakdown": {
         "demandMonetization": 26,
         "dissatisfactionSeverity": 10,
-        "developerNeglect": 16,
-        "veteranUrgency": 3
+        "developerNeglect": 15,
+        "veteranUrgency": 9
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 31,
         "neg30d": 0,
         "neg180d": 3,
-        "unrepliedCount": 15,
-        "unrepliedRatePct": 75,
+        "unrepliedCount": 20,
+        "unrepliedRatePct": 64.5,
         "lastDevReplyDate": "2026-07-20",
-        "daysSinceLastDevReply": 135,
-        "veteranChurnCount": 1,
-        "veteranChurnRatePct": 5,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "daysSinceLastDevReply": 139,
+        "veteranChurnCount": 4,
+        "veteranChurnRatePct": 12.9,
+        "abandonmentSignal": "HIGH_NEGLECT",
         "topPainTags": [
           {
             "tag": "Unresponsive Support",
-            "count": 15,
-            "sharePct": 75
+            "count": 21,
+            "sharePct": 67.7
           },
           {
             "tag": "Missing Export / Core Feature",
-            "count": 13,
-            "sharePct": 65
+            "count": 17,
+            "sharePct": 54.8
           },
           {
             "tag": "Pricing Hike / Billing Shock",
-            "count": 11,
-            "sharePct": 55
+            "count": 14,
+            "sharePct": 45.2
           }
         ],
         "painTagCounts": {
-          "Pricing Hike / Billing Shock": 11,
-          "Buggy Sync / Integration": 9,
-          "Missing Export / Core Feature": 13,
-          "Broken After Theme Update": 5,
-          "Unresponsive Support": 15,
-          "Performance / Store Lag": 2,
-          "General Product Friction": 1
+          "Pricing Hike / Billing Shock": 14,
+          "Buggy Sync / Integration": 13,
+          "Missing Export / Core Feature": 17,
+          "Broken After Theme Update": 6,
+          "Unresponsive Support": 21,
+          "Performance / Store Lag": 3,
+          "General Product Friction": 2
         }
       },
       "mvpRecommendation": {
@@ -955,7 +960,151 @@
         "pricingGapWindow": "Incumbent starts at $35/mo (up to $385/mo); sweet spot wedge at $19/mo flat.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "shippo",
+      "appName": "Shippo ‑ Simplified Shipping",
+      "appUrl": "https://apps.shopify.com/shippo",
+      "developerName": "Shippo",
+      "category": "Shipping",
+      "ratingValue": 4.3,
+      "ratingCount": 320,
+      "hasFreePlan": true,
+      "paidPricesMonthly": [
+        19
+      ],
+      "minPaidPriceMonthly": 19,
+      "maxPaidPriceMonthly": 19,
+      "paidPlanCount": 1,
+      "pricingSummary": "Free plan + $19/mo",
+      "builtForShopify": true,
+      "discoverySource": "seed",
+      "opportunityScore": 57,
+      "scoreBreakdown": {
+        "demandMonetization": 22,
+        "dissatisfactionSeverity": 3,
+        "developerNeglect": 16,
+        "veteranUrgency": 16
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 50,
+        "neg30d": 0,
+        "neg180d": 2,
+        "unrepliedCount": 36,
+        "unrepliedRatePct": 72,
+        "lastDevReplyDate": "2026-08-31",
+        "daysSinceLastDevReply": 97,
+        "veteranChurnCount": 9,
+        "veteranChurnRatePct": 18,
+        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "topPainTags": [
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 35,
+            "sharePct": 70
+          },
+          {
+            "tag": "Unresponsive Support",
+            "count": 33,
+            "sharePct": 66
+          },
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 19,
+            "sharePct": 38
+          }
+        ],
+        "painTagCounts": {
+          "Buggy Sync / Integration": 35,
+          "Missing Export / Core Feature": 18,
+          "Broken After Theme Update": 9,
+          "Unresponsive Support": 33,
+          "Pricing Hike / Billing Shock": 19,
+          "General Product Friction": 2,
+          "Performance / Store Lag": 5
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Buggy Sync / Integration",
+        "suggestedEntryPriceMonthly": 14,
+        "pricingGapWindow": "Incumbent starts at $19/mo (up to $19/mo); sweet spot wedge at $14/mo flat.",
+        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "ali-orders-by-fireapps",
+      "appName": "Zopi: AI AliExpress Dropship",
+      "appUrl": "https://apps.shopify.com/ali-orders-by-fireapps",
+      "developerName": "Zopi ⭐",
+      "category": "Dropshipping",
+      "ratingValue": 4.4,
+      "ratingCount": 288,
+      "hasFreePlan": true,
+      "paidPricesMonthly": [
+        19.9,
+        49.9,
+        199.9
+      ],
+      "minPaidPriceMonthly": 19.9,
+      "maxPaidPriceMonthly": 199.9,
+      "paidPlanCount": 3,
+      "pricingSummary": "Free plan + $19.9–$199.9/mo",
+      "builtForShopify": true,
+      "discoverySource": "seed",
+      "opportunityScore": 56,
+      "scoreBreakdown": {
+        "demandMonetization": 27,
+        "dissatisfactionSeverity": 1,
+        "developerNeglect": 16,
+        "veteranUrgency": 12
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 25,
+        "neg30d": 0,
+        "neg180d": 2,
+        "unrepliedCount": 18,
+        "unrepliedRatePct": 72,
+        "lastDevReplyDate": "2026-09-22",
+        "daysSinceLastDevReply": 75,
+        "veteranChurnCount": 5,
+        "veteranChurnRatePct": 20,
+        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "topPainTags": [
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 14,
+            "sharePct": 56
+          },
+          {
+            "tag": "Unresponsive Support",
+            "count": 11,
+            "sharePct": 44
+          },
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 10,
+            "sharePct": 40
+          }
+        ],
+        "painTagCounts": {
+          "Pricing Hike / Billing Shock": 10,
+          "Buggy Sync / Integration": 14,
+          "Unresponsive Support": 11,
+          "General Product Friction": 5,
+          "Broken After Theme Update": 5,
+          "Missing Export / Core Feature": 10,
+          "Performance / Store Lag": 1
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Buggy Sync / Integration",
+        "suggestedEntryPriceMonthly": 15,
+        "pricingGapWindow": "Incumbent starts at $19.9/mo (up to $199.9/mo); sweet spot wedge at $15/mo flat.",
+        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "wiioerp",
@@ -963,8 +1112,8 @@
       "appUrl": "https://apps.shopify.com/wiioerp",
       "developerName": "Wiio Dropshipping",
       "category": "Dropshipping",
-      "ratingValue": 4.4,
-      "ratingCount": 61,
+      "ratingValue": 4.3,
+      "ratingCount": 62,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         19.99,
@@ -976,43 +1125,43 @@
       "pricingSummary": "Free plan + $19.99–$45.99/mo",
       "builtForShopify": false,
       "discoverySource": "category_live",
-      "opportunityScore": 54,
+      "opportunityScore": 55,
       "scoreBreakdown": {
         "demandMonetization": 21,
-        "dissatisfactionSeverity": 3,
+        "dissatisfactionSeverity": 5,
         "developerNeglect": 23,
-        "veteranUrgency": 7
+        "veteranUrgency": 6
       },
       "reviewMetrics": {
-        "sampledNegReviews": 8,
+        "sampledNegReviews": 9,
         "neg30d": 1,
         "neg180d": 1,
-        "unrepliedCount": 7,
-        "unrepliedRatePct": 87.5,
+        "unrepliedCount": 8,
+        "unrepliedRatePct": 88.9,
         "lastDevReplyDate": "2021-10-05",
-        "daysSinceLastDevReply": 1884,
+        "daysSinceLastDevReply": 1888,
         "veteranChurnCount": 2,
-        "veteranChurnRatePct": 25,
+        "veteranChurnRatePct": 22.2,
         "abandonmentSignal": "CRITICAL_ABANDONED",
         "topPainTags": [
           {
             "tag": "Missing Export / Core Feature",
             "count": 6,
-            "sharePct": 75
+            "sharePct": 66.7
           },
           {
             "tag": "Pricing Hike / Billing Shock",
-            "count": 4,
-            "sharePct": 50
+            "count": 5,
+            "sharePct": 55.6
           },
           {
             "tag": "Unresponsive Support",
             "count": 4,
-            "sharePct": 50
+            "sharePct": 44.4
           }
         ],
         "painTagCounts": {
-          "Pricing Hike / Billing Shock": 4,
+          "Pricing Hike / Billing Shock": 5,
           "Buggy Sync / Integration": 3,
           "Missing Export / Core Feature": 6,
           "Unresponsive Support": 4,
@@ -1026,153 +1175,7 @@
         "pricingGapWindow": "Incumbent starts at $19.99/mo (up to $45.99/mo); sweet spot wedge at $15/mo flat.",
         "mvpWedge": "Ship clean 1-click CSV/API export + bulk rules engine right in the entry plan instead of paywalling basic data portability."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
-    },
-    {
-      "slug": "ali-orders-by-fireapps",
-      "appName": "Zopi: AI AliExpress Dropship",
-      "appUrl": "https://apps.shopify.com/ali-orders-by-fireapps",
-      "developerName": "Zopi ⭐",
-      "category": "Dropshipping",
-      "ratingValue": 4.4,
-      "ratingCount": 289,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        19.9,
-        49.9,
-        199.9
-      ],
-      "minPaidPriceMonthly": 19.9,
-      "maxPaidPriceMonthly": 199.9,
-      "paidPlanCount": 3,
-      "pricingSummary": "Free plan + $19.9–$199.9/mo",
-      "builtForShopify": true,
-      "discoverySource": "seed",
-      "opportunityScore": 52,
-      "scoreBreakdown": {
-        "demandMonetization": 27,
-        "dissatisfactionSeverity": 1,
-        "developerNeglect": 16,
-        "veteranUrgency": 8
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 20,
-        "neg30d": 0,
-        "neg180d": 2,
-        "unrepliedCount": 15,
-        "unrepliedRatePct": 75,
-        "lastDevReplyDate": "2026-09-22",
-        "daysSinceLastDevReply": 71,
-        "veteranChurnCount": 3,
-        "veteranChurnRatePct": 15,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 12,
-            "sharePct": 60
-          },
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 10,
-            "sharePct": 50
-          },
-          {
-            "tag": "Missing Export / Core Feature",
-            "count": 9,
-            "sharePct": 45
-          }
-        ],
-        "painTagCounts": {
-          "Pricing Hike / Billing Shock": 10,
-          "Buggy Sync / Integration": 12,
-          "Unresponsive Support": 8,
-          "General Product Friction": 4,
-          "Broken After Theme Update": 4,
-          "Missing Export / Core Feature": 9,
-          "Performance / Store Lag": 1
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Buggy Sync / Integration",
-        "suggestedEntryPriceMonthly": 15,
-        "pricingGapWindow": "Incumbent starts at $19.9/mo (up to $199.9/mo); sweet spot wedge at $15/mo flat.",
-        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
-      },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
-    },
-    {
-      "slug": "my-online-fashion-store",
-      "appName": "MY ONLINE FASHION STORE",
-      "appUrl": "https://apps.shopify.com/my-online-fashion-store",
-      "developerName": "ccwholesaleclothing",
-      "category": "Dropshipping",
-      "ratingValue": 4.2,
-      "ratingCount": 99,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        9,
-        19,
-        29
-      ],
-      "minPaidPriceMonthly": 9,
-      "maxPaidPriceMonthly": 29,
-      "paidPlanCount": 3,
-      "pricingSummary": "Free plan + $9–$29/mo",
-      "builtForShopify": true,
-      "discoverySource": "category_live",
-      "opportunityScore": 51,
-      "scoreBreakdown": {
-        "demandMonetization": 19,
-        "dissatisfactionSeverity": 7,
-        "developerNeglect": 11,
-        "veteranUrgency": 14
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 12,
-        "neg30d": 1,
-        "neg180d": 3,
-        "unrepliedCount": 7,
-        "unrepliedRatePct": 58.3,
-        "lastDevReplyDate": "2026-11-13",
-        "daysSinceLastDevReply": 19,
-        "veteranChurnCount": 5,
-        "veteranChurnRatePct": 41.7,
-        "abandonmentSignal": "HIGH_NEGLECT",
-        "topPainTags": [
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 8,
-            "sharePct": 66.7
-          },
-          {
-            "tag": "Unresponsive Support",
-            "count": 7,
-            "sharePct": 58.3
-          },
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 7,
-            "sharePct": 58.3
-          }
-        ],
-        "painTagCounts": {
-          "Pricing Hike / Billing Shock": 8,
-          "Broken After Theme Update": 5,
-          "Unresponsive Support": 7,
-          "Buggy Sync / Integration": 7,
-          "Performance / Store Lag": 1,
-          "Missing Export / Core Feature": 4,
-          "General Product Friction": 1
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Pricing Hike / Billing Shock",
-        "suggestedEntryPriceMonthly": 9,
-        "pricingGapWindow": "Incumbent entry is $9/mo with usage/feature upsells up to $29/mo; undercut mid-tier bloat at $9/mo all-inclusive.",
-        "mvpWedge": "Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
-      },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "aliexpress-dropshipping-master",
@@ -1181,7 +1184,7 @@
       "developerName": "Dropshipman",
       "category": "Dropshipping",
       "ratingValue": 4.4,
-      "ratingCount": 321,
+      "ratingCount": 319,
       "hasFreePlan": true,
       "paidPricesMonthly": [
         19.9,
@@ -1194,49 +1197,49 @@
       "pricingSummary": "Free plan + $19.9–$299/mo",
       "builtForShopify": true,
       "discoverySource": "category_live",
-      "opportunityScore": 49,
+      "opportunityScore": 53,
       "scoreBreakdown": {
         "demandMonetization": 27,
         "dissatisfactionSeverity": 1,
-        "developerNeglect": 16,
-        "veteranUrgency": 5
+        "developerNeglect": 15,
+        "veteranUrgency": 10
       },
       "reviewMetrics": {
-        "sampledNegReviews": 20,
+        "sampledNegReviews": 26,
         "neg30d": 0,
         "neg180d": 2,
-        "unrepliedCount": 14,
-        "unrepliedRatePct": 70,
+        "unrepliedCount": 17,
+        "unrepliedRatePct": 65.4,
         "lastDevReplyDate": "2026-06-29",
-        "daysSinceLastDevReply": 156,
-        "veteranChurnCount": 2,
-        "veteranChurnRatePct": 10,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "daysSinceLastDevReply": 160,
+        "veteranChurnCount": 4,
+        "veteranChurnRatePct": 15.4,
+        "abandonmentSignal": "HIGH_NEGLECT",
         "topPainTags": [
           {
-            "tag": "General Product Friction",
-            "count": 8,
-            "sharePct": 40
-          },
-          {
             "tag": "Unresponsive Support",
-            "count": 7,
-            "sharePct": 35
+            "count": 12,
+            "sharePct": 46.2
           },
           {
             "tag": "Buggy Sync / Integration",
-            "count": 7,
-            "sharePct": 35
+            "count": 11,
+            "sharePct": 42.3
+          },
+          {
+            "tag": "General Product Friction",
+            "count": 8,
+            "sharePct": 30.8
           }
         ],
         "painTagCounts": {
           "General Product Friction": 8,
-          "Pricing Hike / Billing Shock": 4,
-          "Unresponsive Support": 7,
-          "Buggy Sync / Integration": 7,
-          "Missing Export / Core Feature": 4,
-          "Performance / Store Lag": 2,
-          "Broken After Theme Update": 2
+          "Pricing Hike / Billing Shock": 8,
+          "Unresponsive Support": 12,
+          "Buggy Sync / Integration": 11,
+          "Missing Export / Core Feature": 7,
+          "Performance / Store Lag": 3,
+          "Broken After Theme Update": 4
         }
       },
       "mvpRecommendation": {
@@ -1245,7 +1248,80 @@
         "pricingGapWindow": "Incumbent starts at $19.9/mo (up to $299/mo); sweet spot wedge at $15/mo flat.",
         "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
       },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
+    },
+    {
+      "slug": "locales-ai",
+      "appName": "Locales.ai: AI Translate ‑GPT5",
+      "appUrl": "https://apps.shopify.com/locales-ai",
+      "developerName": "AGI Forge Global, Inc.",
+      "category": "Currency and translation",
+      "ratingValue": 4.4,
+      "ratingCount": 166,
+      "hasFreePlan": true,
+      "paidPricesMonthly": [
+        9.99,
+        29.99,
+        89.99
+      ],
+      "minPaidPriceMonthly": 9.99,
+      "maxPaidPriceMonthly": 89.99,
+      "paidPlanCount": 3,
+      "pricingSummary": "Free plan + $9.99–$89.99/mo",
+      "builtForShopify": true,
+      "discoverySource": "category_live",
+      "opportunityScore": 47,
+      "scoreBreakdown": {
+        "demandMonetization": 23,
+        "dissatisfactionSeverity": 1,
+        "developerNeglect": 17,
+        "veteranUrgency": 6
+      },
+      "reviewMetrics": {
+        "sampledNegReviews": 10,
+        "neg30d": 0,
+        "neg180d": 0,
+        "unrepliedCount": 8,
+        "unrepliedRatePct": 80,
+        "lastDevReplyDate": "2026-09-24",
+        "daysSinceLastDevReply": 73,
+        "veteranChurnCount": 2,
+        "veteranChurnRatePct": 20,
+        "abandonmentSignal": "CRITICAL_ABANDONED",
+        "topPainTags": [
+          {
+            "tag": "Pricing Hike / Billing Shock",
+            "count": 6,
+            "sharePct": 60
+          },
+          {
+            "tag": "Unresponsive Support",
+            "count": 4,
+            "sharePct": 40
+          },
+          {
+            "tag": "Buggy Sync / Integration",
+            "count": 3,
+            "sharePct": 30
+          }
+        ],
+        "painTagCounts": {
+          "Pricing Hike / Billing Shock": 6,
+          "Broken After Theme Update": 2,
+          "Unresponsive Support": 4,
+          "Buggy Sync / Integration": 3,
+          "Missing Export / Core Feature": 3,
+          "Performance / Store Lag": 1,
+          "General Product Friction": 3
+        }
+      },
+      "mvpRecommendation": {
+        "primaryPainDriver": "Pricing Hike / Billing Shock",
+        "suggestedEntryPriceMonthly": 9,
+        "pricingGapWindow": "Incumbent starts at $9.99/mo (up to $89.99/mo); sweet spot wedge at $9/mo flat.",
+        "mvpWedge": "Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
+      },
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     },
     {
       "slug": "soro",
@@ -1265,16 +1341,16 @@
       "pricingSummary": "$39/mo",
       "builtForShopify": true,
       "discoverySource": "category_live",
-      "opportunityScore": 47,
+      "opportunityScore": 45,
       "scoreBreakdown": {
         "demandMonetization": 19,
-        "dissatisfactionSeverity": 3,
+        "dissatisfactionSeverity": 1,
         "developerNeglect": 25,
         "veteranUrgency": 0
       },
       "reviewMetrics": {
         "sampledNegReviews": 4,
-        "neg30d": 1,
+        "neg30d": 0,
         "neg180d": 2,
         "unrepliedCount": 4,
         "unrepliedRatePct": 100,
@@ -1314,221 +1390,7 @@
         "pricingGapWindow": "Incumbent starts at $39/mo (up to $39/mo); sweet spot wedge at $21/mo flat.",
         "mvpWedge": "Launch flat-rate \"$21/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
       },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
-    },
-    {
-      "slug": "locales-ai",
-      "appName": "Locales.ai: AI Translate ‑GPT5",
-      "appUrl": "https://apps.shopify.com/locales-ai",
-      "developerName": "AGI Forge Global, Inc.",
-      "category": "Currency and translation",
-      "ratingValue": 4.4,
-      "ratingCount": 166,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        9.99,
-        29.99,
-        89.99
-      ],
-      "minPaidPriceMonthly": 9.99,
-      "maxPaidPriceMonthly": 89.99,
-      "paidPlanCount": 3,
-      "pricingSummary": "Free plan + $9.99–$89.99/mo",
-      "builtForShopify": true,
-      "discoverySource": "category_live",
-      "opportunityScore": 47,
-      "scoreBreakdown": {
-        "demandMonetization": 23,
-        "dissatisfactionSeverity": 1,
-        "developerNeglect": 17,
-        "veteranUrgency": 6
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 10,
-        "neg30d": 0,
-        "neg180d": 0,
-        "unrepliedCount": 8,
-        "unrepliedRatePct": 80,
-        "lastDevReplyDate": "2026-09-24",
-        "daysSinceLastDevReply": 69,
-        "veteranChurnCount": 2,
-        "veteranChurnRatePct": 20,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 6,
-            "sharePct": 60
-          },
-          {
-            "tag": "Unresponsive Support",
-            "count": 4,
-            "sharePct": 40
-          },
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 3,
-            "sharePct": 30
-          }
-        ],
-        "painTagCounts": {
-          "Pricing Hike / Billing Shock": 6,
-          "Broken After Theme Update": 2,
-          "Unresponsive Support": 4,
-          "Buggy Sync / Integration": 3,
-          "Missing Export / Core Feature": 3,
-          "Performance / Store Lag": 1,
-          "General Product Friction": 3
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Pricing Hike / Billing Shock",
-        "suggestedEntryPriceMonthly": 9,
-        "pricingGapWindow": "Incumbent starts at $9.99/mo (up to $89.99/mo); sweet spot wedge at $9/mo flat.",
-        "mvpWedge": "Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."
-      },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
-    },
-    {
-      "slug": "shippo",
-      "appName": "Shippo ‑ Simplified Shipping",
-      "appUrl": "https://apps.shopify.com/shippo",
-      "developerName": "Shippo",
-      "category": "Shipping",
-      "ratingValue": 4.3,
-      "ratingCount": 320,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        19
-      ],
-      "minPaidPriceMonthly": 19,
-      "maxPaidPriceMonthly": 19,
-      "paidPlanCount": 1,
-      "pricingSummary": "Free plan + $19/mo",
-      "builtForShopify": true,
-      "discoverySource": "seed",
-      "opportunityScore": 46,
-      "scoreBreakdown": {
-        "demandMonetization": 22,
-        "dissatisfactionSeverity": 3,
-        "developerNeglect": 16,
-        "veteranUrgency": 5
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 20,
-        "neg30d": 0,
-        "neg180d": 2,
-        "unrepliedCount": 15,
-        "unrepliedRatePct": 75,
-        "lastDevReplyDate": "2026-08-31",
-        "daysSinceLastDevReply": 93,
-        "veteranChurnCount": 2,
-        "veteranChurnRatePct": 10,
-        "abandonmentSignal": "CRITICAL_ABANDONED",
-        "topPainTags": [
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 14,
-            "sharePct": 70
-          },
-          {
-            "tag": "Unresponsive Support",
-            "count": 12,
-            "sharePct": 60
-          },
-          {
-            "tag": "Pricing Hike / Billing Shock",
-            "count": 9,
-            "sharePct": 45
-          }
-        ],
-        "painTagCounts": {
-          "Buggy Sync / Integration": 14,
-          "Missing Export / Core Feature": 8,
-          "Broken After Theme Update": 3,
-          "Unresponsive Support": 12,
-          "Pricing Hike / Billing Shock": 9
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Buggy Sync / Integration",
-        "suggestedEntryPriceMonthly": 14,
-        "pricingGapWindow": "Incumbent starts at $19/mo (up to $19/mo); sweet spot wedge at $14/mo flat.",
-        "mvpWedge": "Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."
-      },
-      "scannedAt": "2026-12-02T00:15:46.034Z"
-    },
-    {
-      "slug": "usadrop",
-      "appName": "USAdrop‑Dropshipping & POD",
-      "appUrl": "https://apps.shopify.com/usadrop",
-      "developerName": "USAdrop",
-      "category": "Dropshipping",
-      "ratingValue": 3.9,
-      "ratingCount": 98,
-      "hasFreePlan": true,
-      "paidPricesMonthly": [
-        29.99,
-        45.99
-      ],
-      "minPaidPriceMonthly": 29.99,
-      "maxPaidPriceMonthly": 45.99,
-      "paidPlanCount": 2,
-      "pricingSummary": "Free plan + $29.99–$45.99/mo",
-      "builtForShopify": true,
-      "discoverySource": "category_live",
-      "opportunityScore": 44,
-      "scoreBreakdown": {
-        "demandMonetization": 22,
-        "dissatisfactionSeverity": 11,
-        "developerNeglect": 8,
-        "veteranUrgency": 3
-      },
-      "reviewMetrics": {
-        "sampledNegReviews": 13,
-        "neg30d": 1,
-        "neg180d": 2,
-        "unrepliedCount": 7,
-        "unrepliedRatePct": 53.8,
-        "lastDevReplyDate": "2026-11-30",
-        "daysSinceLastDevReply": 2,
-        "veteranChurnCount": 1,
-        "veteranChurnRatePct": 7.7,
-        "abandonmentSignal": "HIGH_NEGLECT",
-        "topPainTags": [
-          {
-            "tag": "Unresponsive Support",
-            "count": 8,
-            "sharePct": 61.5
-          },
-          {
-            "tag": "Missing Export / Core Feature",
-            "count": 6,
-            "sharePct": 46.2
-          },
-          {
-            "tag": "Buggy Sync / Integration",
-            "count": 5,
-            "sharePct": 38.5
-          }
-        ],
-        "painTagCounts": {
-          "Unresponsive Support": 8,
-          "Missing Export / Core Feature": 6,
-          "Buggy Sync / Integration": 5,
-          "General Product Friction": 3,
-          "Pricing Hike / Billing Shock": 4,
-          "Performance / Store Lag": 3,
-          "Broken After Theme Update": 2
-        }
-      },
-      "mvpRecommendation": {
-        "primaryPainDriver": "Unresponsive Support",
-        "suggestedEntryPriceMonthly": 22,
-        "pricingGapWindow": "Incumbent starts at $29.99/mo (up to $45.99/mo); sweet spot wedge at $22/mo flat.",
-        "mvpWedge": "Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."
-      },
-      "scannedAt": "2026-12-02T08:29:07.372Z"
+      "scannedAt": "2026-12-06T12:49:27.597Z"
     }
   ]
 }
