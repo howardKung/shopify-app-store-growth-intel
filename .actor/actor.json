@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-app-store-growth-intel",
+  "title": "Shopify App Store Niche Gap & Review Pain Signals API (Zero-PII)",
+  "description": "Detect monetized Shopify App Store incumbents suffering from rising 1-2 star dissatisfaction, developer reply neglect, and veteran merchant (>=1 yr) churn. 100% Zero-PII derived telemetry (zero raw reviews or merchant identities stored) with MVP entry pricing wedges.",
+  "version": "1.0",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

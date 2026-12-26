@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shopify App Ecosystem Gap &amp; Review Pain Signals Live Feed (Zero-PII)</title>
+  <meta name="description" content="Weekly auto-updated Programmatic SEO intelligence feed identifying monetized Shopify App Store categories with rising 1-2 star friction, 80-100% developer reply neglect, and veteran merchant churn. 100% Zero-PII." />
+  <link rel="canonical" href="https://howardkung.github.io/shopify-app-store-growth-intel/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shopify App Ecosystem Gap &amp; Review Pain Signals Live Feed" />
+  <meta property="og:description" content="Real weekly telemetry of paid Shopify App Store incumbents showing developer neglect, pricing shock, and sync pain — built for SaaS builders &amp; ecommerce agencies." />
+  <meta property="og:url" content="https://howardkung.github.io/shopify-app-store-growth-intel/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Dataset",
+        "name": "Shopify App Ecosystem Gap & Review Pain Signals Live Feed (Zero-PII)",
+        "description": "Weekly automated market gap telemetry across paid Shopify App Store incumbents measuring opportunity gap scores, unreplied 1-2 star review ratios, veteran merchant churn, and abstract pain drivers without storing any PII or raw review text.",
+        "url": "https://howardkung.github.io/shopify-app-store-growth-intel/",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "keywords": [
+          "Shopify App Store gap analysis",
+          "Shopify SaaS ideas",
+          "Shopify app review pain signals",
+          "ecommerce market intelligence",
+          "Zero-PII B2B signals"
+        ],
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://raw.githubusercontent.com/howardKung/shopify-app-store-growth-intel/main/output/shopify_gap_intelligence.json"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Shopify Niche Opportunity & Gap Intelligence Engine",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Node.js 22, Docker, Apify",
+        "url": "https://github.com/howardKung/shopify-app-store-growth-intel"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #090a0d;
+      --panel: #101217;
+      --elevated: #171a22;
+      --border: #202532;
+      --border-strong: #2f374a;
+      --text: #f3f5f8;
+      --muted: #9aa2b2;
+      --dim: #677083;
+      --emerald: #10b981;
+      --emerald-bg: rgba(16, 185, 129, 0.12);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.12);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.12);
+      --display: 'Space Grotesk', sans-serif;
+      --sans: 'Inter', sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .num, code, .mono {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1260px; margin: 0 auto; padding: 0 22px; }
+    .topbar {
+      background: #060709;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      padding: 9px 0;
+    }
+    .topbar-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .badge-live {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 2px 8px; background: var(--emerald-bg);
+      border: 1px solid rgba(16,185,129,0.35); color: var(--emerald); font-weight: 600;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); }
+    header {
+      padding: 44px 0 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      font-family: var(--mono); font-size: 12px; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--amber); display: block; margin-bottom: 10px;
+    }
+    h1 {
+      font-family: var(--display); font-size: clamp(28px, 3.8vw, 44px);
+      line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 14px;
+    }
+    .lead { color: var(--muted); max-width: 780px; font-size: 16px; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 9px 15px; font-family: var(--mono); font-size: 12.5px; font-weight: 600;
+      border: 1px solid var(--border-strong); background: var(--elevated); color: var(--text);
+      border-radius: 3px; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--muted); }
+    .btn-primary { background: var(--text); color: #090a0d; border-color: var(--text); }
+    .btn-amber { background: var(--amber); color: #090a0d; border-color: var(--amber); }
+    .btn-emerald { background: var(--emerald-bg); color: var(--emerald); border-color: rgba(16,185,129,0.45); }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border); border-left: 1px solid var(--border);
+      margin-top: 28px;
+    }
+    .kpi {
+      padding: 16px 18px; background: var(--panel);
+      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .kpi-label { font-family: var(--mono); font-size: 11px; color: var(--dim); text-transform: uppercase; }
+    .kpi-val { font-family: var(--mono); font-size: 23px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+
+    .section { padding: 44px 0; border-bottom: 1px solid var(--border); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding: 14px 18px; background: var(--panel);
+      border: 1px solid var(--border-strong); border-bottom: none;
+    }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="search"], select {
+      background: var(--bg); border: 1px solid var(--border-strong); color: var(--text);
+      padding: 8px 12px; font-family: var(--mono); font-size: 12.5px; border-radius: 2px;
+    }
+    input[type="search"] { min-width: 250px; }
+    .table-box { border: 1px solid var(--border-strong); background: var(--panel); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      text-align: left; padding: 11px 14px; background: #0c0e13;
+      font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--dim);
+      border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    td { padding: 13px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:hover { background: #161a23; }
+    .tag {
+      display: inline-block; padding: 2px 6px; font-family: var(--mono); font-size: 11px;
+      border: 1px solid var(--border-strong); background: var(--elevated); color: var(--muted);
+      margin: 2px 4px 2px 0; border-radius: 2px;
+    }
+    .tag-crit { background: var(--red-bg); border-color: rgba(239,68,68,0.45); color: #fca5a5; }
+    .tag-score { background: var(--amber-bg); border-color: rgba(245,158,11,0.45); color: var(--amber); font-weight: 700; }
+
+    .funnel-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 20px;
+    }
+    .card {
+      border: 1px solid var(--border); background: var(--panel); padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card h3 { font-family: var(--display); font-size: 17px; margin: 8px 0; }
+    .card p { color: var(--muted); font-size: 13px; margin: 0 0 14px; }
+    .gumroad-box {
+      margin-top: 24px; padding: 26px; border: 1px solid rgba(245,158,11,0.45);
+      background: #11131a; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    footer { padding: 32px 0; color: var(--dim); font-size: 12.5px; }
+    @media (max-width: 900px) {
+      .kpi-grid, .funnel-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .kpi-grid, .funnel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <span class="badge-live"><span class="dot"></span> WEEKLY AUTO-REFRESH (SUN 04:00 UTC)</span>
+        <span id="syncStatus">SYNC: VERIFIED SNAPSHOT</span>
+        <span>ZERO-PII REDLINE: 0 RAW REVIEWS STORED</span>
+      </div>
+      <div style="display:flex;gap:16px;">
+        <a href="https://howardkung.github.io/signalstack-revops-os/">← SignalStack RevOps OS Hub</a>
+        <a href="https://howardkung.github.io/sec-form-d-funding-signals/">SEC Form D Live Tracker ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <span class="eyebrow">Programmatic SaaS Arbitrage &amp; Ecommerce Agency Intel</span>
+      <h1>Shopify App Ecosystem Gap &amp; Review Pain Signals Live Feed</h1>
+      <p class="lead">
+        Identifies monetized Shopify App Store incumbents (<code>$X/mo</code> paid tiers, <code>&gt;= 30</code> ratings, <code>&lt;= 4.4★</code>) suffering from severe developer reply neglect, long-tenure merchant churn (<code>&gt;= 1 yr</code>), and recurring sync or billing friction. Powered by 100% Zero-PII in-memory telemetry.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://howardkung.github.io/signalstack-revops-os/">Open SignalStack RevOps OS Hub ↗</a>
+        <a class="btn btn-emerald" href="https://apify.com/howardkung/ecommerce-store-app-intel-api-zero-pii" target="_blank" rel="noopener">Ecommerce Store App-Stack API ($10/1k) ↗</a>
+        <a class="btn btn-amber" href="https://howardk1.gumroad.com/l/agentguard-pro-kit" target="_blank" rel="noopener">AgentGuard Pro Kit ($49 / $89) ↗</a>
+        <a class="btn" href="https://github.com/howardKung/shopify-app-store-growth-intel" target="_blank" rel="noopener">GitHub Source</a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Qualifying Bleeding Apps</div>
+          <div class="kpi-val" id="kpiAppsCount">21</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Avg Unreplied 1–2★ Rate</div>
+          <div class="kpi-val" id="kpiAvgUnreplied">88.4%</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Top Opportunity Score</div>
+          <div class="kpi-val" id="kpiTopScore">84 / 100</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Last Telemetry Sweep</div>
+          <div class="kpi-val" id="kpiLastScan" style="font-size:17px;">2026-12-20 UTC</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="toolbar">
+        <div class="controls">
+          <input type="search" id="searchBox" placeholder="Search app, category, pain driver, wedge..." aria-label="Search Shopify gap signals" />
+          <select id="painFilter" aria-label="Filter by pain tag">
+            <option value="">All Abstract Pain Drivers</option>
+            <option value="Unresponsive Support">Unresponsive Support</option>
+            <option value="Buggy Sync / Integration">Buggy Sync / Integration</option>
+            <option value="Pricing Hike / Billing Shock">Pricing Hike / Billing Shock</option>
+            <option value="Missing Export / Core Feature">Missing Export / Core Feature</option>
+            <option value="Broken After Theme Update">Broken After Theme Update</option>
+            <option value="Performance / Store Lag">Performance / Store Lag</option>
+          </select>
+          <select id="abandonFilter" aria-label="Filter by abandonment status">
+            <option value="">All Neglect Levels</option>
+            <option value="CRITICAL_ABANDONED">CRITICAL_ABANDONED Only</option>
+          </select>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn" id="copyJsonBtn">Copy Filtered JSON</button>
+          <button type="button" class="btn" id="copyCsvBtn">Copy CSV</button>
+        </div>
+      </div>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Gap Score</th>
+              <th>Incumbent App &amp; Pricing</th>
+              <th>Rating / Volume</th>
+              <th>Neglect &amp; Veteran Churn</th>
+              <th>Top Abstract Pain Tags (1–2★)</th>
+              <th>Suggested MVP Wedge &amp; Price</th>
+            </tr>
+          </thead>
+          <tbody id="gapTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Cross-Product Monetization Matrix -->
+    <section class="section">
+      <span class="eyebrow">SignalStack Zero-PII B2B API Suite</span>
+      <h2 style="font-family:var(--display);font-size:26px;margin:0 0 8px;">Automate Your Ecommerce &amp; B2B GTM Pipelines</h2>
+      <p style="color:var(--muted);margin:0 0 18px;">Pair weekly Shopify SaaS gap intelligence with live Pay-Per-Event (`$0` on 0 matches) corporate signal APIs on Apify Store.</p>
+
+      <div class="funnel-grid">
+        <div class="card">
+          <div>
+            <span class="tag">$10.00 / 1k · LIVE</span>
+            <h3>Ecommerce Store App Intel API</h3>
+            <p>Detect 60+ installed Shopify &amp; WooCommerce apps, pixels, SKU counts, and pricing tiers across target merchant domains.</p>
+          </div>
+          <a class="btn btn-primary" href="https://apify.com/howardkung/ecommerce-store-app-intel-api-zero-pii" target="_blank" rel="noopener">Run on Apify ↗</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">$15.00 / 1k · LIVE</span>
+            <h3>Multi-ATS Hiring Signals API</h3>
+            <p>Extract live Greenhouse, Lever, Ashby &amp; Workable job velocity and 60+ tech-stack tags with 0 headless browser cost.</p>
+          </div>
+          <a class="btn btn-primary" href="https://apify.com/howardkung/multi-ats-hiring-signals-api-zero-pii" target="_blank" rel="noopener">Run on Apify ↗</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">$8.00 / 1k · LIVE</span>
+            <h3>Company DNS &amp; Email-Auth Signals</h3>
+            <p>Inspect MX gateways (Proofpoint/Mimecast), DMARC/SPF posture, and Vanta/Drata trust centers before cold outreach.</p>
+          </div>
+          <a class="btn btn-primary" href="https://apify.com/howardkung/company-dns-email-auth-tech-stack-signals-zero-pii" target="_blank" rel="noopener">Run on Apify ↗</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">$10.00 / 1k · LIVE</span>
+            <h3>US Startup Funding — SEC Form D</h3>
+            <p>Capture newly funded US operating startups 30–90 days before Crunchbase with 95%+ Clay/Apollo disambiguation keys.</p>
+          </div>
+          <a class="btn btn-primary" href="https://apify.com/howardkung/sec-form-d-funding-signals" target="_blank" rel="noopener">Run on Apify ↗</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">$10.00 / 1k · LIVE</span>
+            <h3>SEC Form 4 Insider Cluster Buys</h3>
+            <p>Real-time open-market Code 'P' C-suite &amp; Director stock purchases directly from official SEC EDGAR XML filings.</p>
+          </div>
+          <a class="btn btn-primary" href="https://apify.com/howardkung/sec-form4-insider-cluster-buys-api-zero-pii" target="_blank" rel="noopener">Run on Apify ↗</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <span class="tag">LIVE HUB · $0</span>
+            <h3>SignalStack RevOps OS Portal</h3>
+            <p>Explore unified daily/weekly public signals, VS Code / OpenVSX DevTool gaps, and cURL / Python / n8n / MCP snippets.</p>
+          </div>
+          <a class="btn btn-emerald" href="https://howardkung.github.io/signalstack-revops-os/">Visit Flagship Hub ↗</a>
+        </div>
+      </div>
+
+      <div class="gumroad-box">
+        <div style="max-width:700px;">
+          <span class="eyebrow" style="margin-bottom:4px;">n8n + Supabase + MCP Guardrail Infrastructure</span>
+          <h3 style="font-family:var(--display);font-size:22px;margin:0 0 8px;">AgentGuard Pro Kit — $49 Solo / $89 Agency Unlimited</h3>
+          <p style="color:var(--muted);margin:0;font-size:13.5px;">
+            Stop runaway AI agent loops from burning $500+ overnight. Atomic PostgreSQL <code>FOR UPDATE</code> LLM budget circuit breaker, exponential-backoff Webhook DLQ, MCP Proxy, and 10-second White-Label Client ROI Portal.
+          </p>
+        </div>
+        <a class="btn btn-amber" href="https://howardk1.gumroad.com/l/agentguard-pro-kit" target="_blank" rel="noopener">Get AgentGuard Pro on Gumroad ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;">
+      <span>2026 Shopify Niche Opportunity &amp; Gap Intelligence Engine · 100% Zero-PII Derived Telemetry.</span>
+      <span class="mono">
+        <a href="https://howardkung.github.io/signalstack-revops-os/">SignalStack Hub</a> ·
+        <a href="https://github.com/howardKung/shopify-app-store-growth-intel">GitHub</a> ·
+        <a href="https://howardk1.gumroad.com/l/agentguard-pro-kit">Gumroad</a>
+      </span>
+    </div>
+  </footer>
+
+  <script id="embeddedGapData" type="application/json">{"reportTitle":"2026 Shopify Niche Opportunity & Gap Intelligence Report","generatedAt":"2026-12-20T09:52:21.307Z","mode":"top50","compliance":{"zeroPii":true,"rawReviewTextStored":false,"merchantNamesStored":false,"merchantCountriesStored":false,"merchantUrlsStored":false},"scanSummary":{"candidatesEvaluated":46,"qualifyingAppsCount":21,"rejectedCount":25,"stage1Criteria":"Paid monthly plan ($X/mo) AND ratingCount >= 30 AND ratingValue <= 4.4"},"apps":[{"slug":"marketplace-connect","appName":"Shopify Marketplace Connect","appUrl":"https://apps.shopify.com/marketplace-connect","developerName":"Shopify","category":"Marketplaces","ratingValue":4.2,"ratingCount":2181,"hasFreePlan":false,"paidPricesMonthly":[99],"minPaidPriceMonthly":99,"maxPaidPriceMonthly":99,"paidPlanCount":1,"pricingSummary":"$99/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":84,"scoreBreakdown":{"demandMonetization":30,"dissatisfactionSeverity":13,"developerNeglect":25,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":2,"neg180d":40,"unrepliedCount":50,"unrepliedRatePct":100,"lastDevReplyDate":null,"daysSinceLastDevReply":999,"veteranChurnCount":11,"veteranChurnRatePct":22,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":32,"sharePct":64},{"tag":"Unresponsive Support","count":23,"sharePct":46},{"tag":"Missing Export / Core Feature","count":15,"sharePct":30}],"painTagCounts":{"Buggy Sync / Integration":32,"Unresponsive Support":23,"Missing Export / Core Feature":15,"Performance / Store Lag":8,"Pricing Hike / Billing Shock":7,"General Product Friction":11,"Broken After Theme Update":6}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":54,"pricingGapWindow":"Incumbent starts at $99/mo (up to $99/mo); sweet spot wedge at $54/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"whatsapp-chat-button","appName":"SL: WhatsApp Chat + Marketing","appUrl":"https://apps.shopify.com/whatsapp-chat-button","developerName":"SuperLemon App","category":"Abandoned cart","ratingValue":3.5,"ratingCount":343,"hasFreePlan":true,"paidPricesMonthly":[9.99,29.99],"minPaidPriceMonthly":9.99,"maxPaidPriceMonthly":29.99,"paidPlanCount":2,"pricingSummary":"Free plan + $9.99–$29.99/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":78,"scoreBreakdown":{"demandMonetization":22,"dissatisfactionSeverity":15,"developerNeglect":22,"veteranUrgency":19},"reviewMetrics":{"sampledNegReviews":50,"neg30d":0,"neg180d":0,"unrepliedCount":41,"unrepliedRatePct":82,"lastDevReplyDate":"2023-09-07","daysSinceLastDevReply":1200,"veteranChurnCount":26,"veteranChurnRatePct":52,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Unresponsive Support","count":31,"sharePct":62},{"tag":"Pricing Hike / Billing Shock","count":18,"sharePct":36},{"tag":"Buggy Sync / Integration","count":16,"sharePct":32}],"painTagCounts":{"Pricing Hike / Billing Shock":18,"Unresponsive Support":31,"Buggy Sync / Integration":16,"Missing Export / Core Feature":14,"General Product Friction":8,"Broken After Theme Update":9,"Performance / Store Lag":1}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent starts at $9.99/mo (up to $29.99/mo); sweet spot wedge at $9/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"correios-sedex-pac","appName":"Correios ‑ SEDEX ‑ PAC","appUrl":"https://apps.shopify.com/correios-sedex-pac","developerName":"Gadol Apps","category":"Shipping rates","ratingValue":3.7,"ratingCount":75,"hasFreePlan":true,"paidPricesMonthly":[9.99,14.99,54.99],"minPaidPriceMonthly":9.99,"maxPaidPriceMonthly":54.99,"paidPlanCount":3,"pricingSummary":"Free plan + $9.99–$54.99/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":77,"scoreBreakdown":{"demandMonetization":21,"dissatisfactionSeverity":12,"developerNeglect":25,"veteranUrgency":19},"reviewMetrics":{"sampledNegReviews":21,"neg30d":0,"neg180d":0,"unrepliedCount":21,"unrepliedRatePct":100,"lastDevReplyDate":null,"daysSinceLastDevReply":999,"veteranChurnCount":10,"veteranChurnRatePct":47.6,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Unresponsive Support","count":15,"sharePct":71.4},{"tag":"Missing Export / Core Feature","count":12,"sharePct":57.1},{"tag":"Buggy Sync / Integration","count":6,"sharePct":28.6}],"painTagCounts":{"Unresponsive Support":15,"Buggy Sync / Integration":6,"Missing Export / Core Feature":12,"General Product Friction":4,"Pricing Hike / Billing Shock":1,"Performance / Store Lag":2}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent starts at $9.99/mo (up to $54.99/mo); sweet spot wedge at $9/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"easyship","appName":"Easyship ‑ All in One Shipping","appUrl":"https://apps.shopify.com/easyship","developerName":"Easyship","category":"Shipping","ratingValue":4.1,"ratingCount":427,"hasFreePlan":true,"paidPricesMonthly":[29,69,99,199],"minPaidPriceMonthly":29,"maxPaidPriceMonthly":199,"paidPlanCount":4,"pricingSummary":"Free plan + $29–$199/mo","builtForShopify":false,"discoverySource":"category_live","opportunityScore":74,"scoreBreakdown":{"demandMonetization":28,"dissatisfactionSeverity":10,"developerNeglect":23,"veteranUrgency":13},"reviewMetrics":{"sampledNegReviews":50,"neg30d":1,"neg180d":6,"unrepliedCount":42,"unrepliedRatePct":84,"lastDevReplyDate":"2025-10-07","daysSinceLastDevReply":439,"veteranChurnCount":6,"veteranChurnRatePct":12,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":33,"sharePct":66},{"tag":"Pricing Hike / Billing Shock","count":27,"sharePct":54},{"tag":"Unresponsive Support","count":27,"sharePct":54}],"painTagCounts":{"Pricing Hike / Billing Shock":27,"Unresponsive Support":27,"Buggy Sync / Integration":33,"Missing Export / Core Feature":15,"Broken After Theme Update":5,"Performance / Store Lag":6,"General Product Friction":7}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":22,"pricingGapWindow":"Incumbent starts at $29/mo (up to $199/mo); sweet spot wedge at $22/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"whatflow","appName":"WhatFlow: Whatsapp Automation","appUrl":"https://apps.shopify.com/whatflow","developerName":"Scrptble","category":"Chat","ratingValue":4.1,"ratingCount":387,"hasFreePlan":true,"paidPricesMonthly":[4.99,9.99,14.99,24.99,49.99],"minPaidPriceMonthly":4.99,"maxPaidPriceMonthly":49.99,"paidPlanCount":5,"pricingSummary":"Free plan + $4.99–$49.99/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":73,"scoreBreakdown":{"demandMonetization":26,"dissatisfactionSeverity":16,"developerNeglect":16,"veteranUrgency":15},"reviewMetrics":{"sampledNegReviews":50,"neg30d":3,"neg180d":12,"unrepliedCount":37,"unrepliedRatePct":74,"lastDevReplyDate":"2026-08-26","daysSinceLastDevReply":116,"veteranChurnCount":7,"veteranChurnRatePct":14,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"General Product Friction","count":24,"sharePct":48},{"tag":"Buggy Sync / Integration","count":15,"sharePct":30},{"tag":"Unresponsive Support","count":10,"sharePct":20}],"painTagCounts":{"General Product Friction":24,"Pricing Hike / Billing Shock":7,"Buggy Sync / Integration":15,"Missing Export / Core Feature":7,"Unresponsive Support":10,"Broken After Theme Update":1}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent entry is $4.99/mo with usage/feature upsells up to $49.99/mo; undercut mid-tier bloat at $9/mo all-inclusive.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"helpdesk","appName":"Gorgias: AI Agent & Helpdesk","appUrl":"https://apps.shopify.com/helpdesk","developerName":"Gorgias Inc.","category":"Helpdesk","ratingValue":4.3,"ratingCount":710,"hasFreePlan":false,"paidPricesMonthly":[10,60,360,900],"minPaidPriceMonthly":10,"maxPaidPriceMonthly":900,"paidPlanCount":4,"pricingSummary":"$10–$900/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":71,"scoreBreakdown":{"demandMonetization":29,"dissatisfactionSeverity":7,"developerNeglect":19,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":1,"neg180d":6,"unrepliedCount":35,"unrepliedRatePct":70,"lastDevReplyDate":"2026-06-19","daysSinceLastDevReply":184,"veteranChurnCount":10,"veteranChurnRatePct":20,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Unresponsive Support","count":36,"sharePct":72},{"tag":"Pricing Hike / Billing Shock","count":23,"sharePct":46},{"tag":"Missing Export / Core Feature","count":18,"sharePct":36}],"painTagCounts":{"Buggy Sync / Integration":13,"Missing Export / Core Feature":18,"Performance / Store Lag":3,"Pricing Hike / Billing Shock":23,"Unresponsive Support":36,"Broken After Theme Update":5,"General Product Friction":7}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent starts at $10/mo (up to $900/mo); sweet spot wedge at $9/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"spocket","appName":"Spocket: US & EU Dropshipping","appUrl":"https://apps.shopify.com/spocket","developerName":"Spocket","category":"Dropshipping","ratingValue":3.5,"ratingCount":615,"hasFreePlan":true,"paidPricesMonthly":[39.99,59.99,99.99],"minPaidPriceMonthly":39.99,"maxPaidPriceMonthly":99.99,"paidPlanCount":3,"pricingSummary":"Free plan + $39.99–$99.99/mo","builtForShopify":false,"discoverySource":"seed","opportunityScore":70,"scoreBreakdown":{"demandMonetization":29,"dissatisfactionSeverity":22,"developerNeglect":12,"veteranUrgency":7},"reviewMetrics":{"sampledNegReviews":50,"neg30d":2,"neg180d":10,"unrepliedCount":34,"unrepliedRatePct":68,"lastDevReplyDate":"2026-11-30","daysSinceLastDevReply":20,"veteranChurnCount":3,"veteranChurnRatePct":6,"abandonmentSignal":"HIGH_NEGLECT","topPainTags":[{"tag":"Pricing Hike / Billing Shock","count":38,"sharePct":76},{"tag":"Unresponsive Support","count":26,"sharePct":52},{"tag":"Buggy Sync / Integration","count":14,"sharePct":28}],"painTagCounts":{"Pricing Hike / Billing Shock":38,"Unresponsive Support":26,"Buggy Sync / Integration":14,"Missing Export / Core Feature":12,"General Product Friction":7,"Broken After Theme Update":9,"Performance / Store Lag":4}},"mvpRecommendation":{"primaryPainDriver":"Pricing Hike / Billing Shock","suggestedEntryPriceMonthly":22,"pricingGapWindow":"Incumbent starts at $39.99/mo (up to $99.99/mo); sweet spot wedge at $22/mo flat.","mvpWedge":"Launch flat-rate \"$22/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"shiprocket","appName":"Shiprocket: eCommerce Shipping","appUrl":"https://apps.shopify.com/shiprocket","developerName":"Shiprocket - Shipping in India","category":"Shipping","ratingValue":3.9,"ratingCount":650,"hasFreePlan":true,"paidPricesMonthly":[3,6,9],"minPaidPriceMonthly":3,"maxPaidPriceMonthly":9,"paidPlanCount":3,"pricingSummary":"Free plan + $3–$9/mo","builtForShopify":false,"discoverySource":"seed","opportunityScore":69,"scoreBreakdown":{"demandMonetization":21,"dissatisfactionSeverity":16,"developerNeglect":16,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":2,"neg180d":10,"unrepliedCount":36,"unrepliedRatePct":72,"lastDevReplyDate":"2026-08-19","daysSinceLastDevReply":123,"veteranChurnCount":8,"veteranChurnRatePct":16,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Unresponsive Support","count":21,"sharePct":42},{"tag":"General Product Friction","count":18,"sharePct":36},{"tag":"Buggy Sync / Integration","count":17,"sharePct":34}],"painTagCounts":{"Pricing Hike / Billing Shock":15,"Unresponsive Support":21,"Buggy Sync / Integration":17,"Missing Export / Core Feature":10,"General Product Friction":18,"Broken After Theme Update":7,"Performance / Store Lag":5}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent entry is $3/mo with usage/feature upsells up to $9/mo; undercut mid-tier bloat at $9/mo all-inclusive.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"shipstation","appName":"ShipStation Orders & Inventory","appUrl":"https://apps.shopify.com/shipstation","developerName":"ShipStation","category":"Shipping","ratingValue":4.2,"ratingCount":709,"hasFreePlan":false,"paidPricesMonthly":[14.99,29.99,349.99],"minPaidPriceMonthly":14.99,"maxPaidPriceMonthly":349.99,"paidPlanCount":3,"pricingSummary":"$14.99–$349.99/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":65,"scoreBreakdown":{"demandMonetization":29,"dissatisfactionSeverity":9,"developerNeglect":11,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":2,"neg180d":5,"unrepliedCount":36,"unrepliedRatePct":72,"lastDevReplyDate":"2026-12-14","daysSinceLastDevReply":6,"veteranChurnCount":12,"veteranChurnRatePct":24,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":31,"sharePct":62},{"tag":"Unresponsive Support","count":29,"sharePct":58},{"tag":"Pricing Hike / Billing Shock","count":24,"sharePct":48}],"painTagCounts":{"Pricing Hike / Billing Shock":24,"Broken After Theme Update":5,"Unresponsive Support":29,"Buggy Sync / Integration":31,"Missing Export / Core Feature":17,"General Product Friction":5,"Performance / Store Lag":4}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":11,"pricingGapWindow":"Incumbent starts at $14.99/mo (up to $349.99/mo); sweet spot wedge at $11/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"freightcom-delivery","appName":"ClickShip | Shipping Platform","appUrl":"https://apps.shopify.com/freightcom-delivery","developerName":"Freightcom","category":"Shipping","ratingValue":4.3,"ratingCount":183,"hasFreePlan":true,"paidPricesMonthly":[9.99,29.99,30],"minPaidPriceMonthly":9.99,"maxPaidPriceMonthly":30,"paidPlanCount":3,"pricingSummary":"Free plan + $9.99–$30/mo","builtForShopify":false,"discoverySource":"category_live","opportunityScore":65,"scoreBreakdown":{"demandMonetization":21,"dissatisfactionSeverity":8,"developerNeglect":21,"veteranUrgency":15},"reviewMetrics":{"sampledNegReviews":20,"neg30d":2,"neg180d":3,"unrepliedCount":14,"unrepliedRatePct":70,"lastDevReplyDate":"2025-09-26","daysSinceLastDevReply":450,"veteranChurnCount":6,"veteranChurnRatePct":30,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":14,"sharePct":70},{"tag":"Unresponsive Support","count":13,"sharePct":65},{"tag":"Pricing Hike / Billing Shock","count":10,"sharePct":50}],"painTagCounts":{"General Product Friction":1,"Pricing Hike / Billing Shock":10,"Buggy Sync / Integration":14,"Unresponsive Support":13,"Broken After Theme Update":3,"Missing Export / Core Feature":2,"Performance / Store Lag":1}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent starts at $9.99/mo (up to $30/mo); sweet spot wedge at $9/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"live-chat-and-cloud-api","appName":"Pushdaddy Many Chat ,Cloud API","appUrl":"https://apps.shopify.com/live-chat-and-cloud-api","developerName":"Pushdaddy","category":"Abandoned cart","ratingValue":4.3,"ratingCount":929,"hasFreePlan":false,"paidPricesMonthly":[2.99],"minPaidPriceMonthly":2.99,"maxPaidPriceMonthly":2.99,"paidPlanCount":1,"pricingSummary":"$2.99/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":65,"scoreBreakdown":{"demandMonetization":22,"dissatisfactionSeverity":3,"developerNeglect":24,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":0,"neg180d":0,"unrepliedCount":48,"unrepliedRatePct":96,"lastDevReplyDate":"2024-11-15","daysSinceLastDevReply":765,"veteranChurnCount":12,"veteranChurnRatePct":24,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Pricing Hike / Billing Shock","count":20,"sharePct":40},{"tag":"Unresponsive Support","count":17,"sharePct":34},{"tag":"General Product Friction","count":13,"sharePct":26}],"painTagCounts":{"Pricing Hike / Billing Shock":20,"General Product Friction":13,"Unresponsive Support":17,"Missing Export / Core Feature":11,"Buggy Sync / Integration":8,"Performance / Store Lag":1,"Broken After Theme Update":4}},"mvpRecommendation":{"primaryPainDriver":"Pricing Hike / Billing Shock","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent entry is $2.99/mo with usage/feature upsells up to $2.99/mo; undercut mid-tier bloat at $9/mo all-inclusive.","mvpWedge":"Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"backup","appName":"Rewind Backups","appUrl":"https://apps.shopify.com/backup","developerName":"Rewind","category":"Security - Other","ratingValue":4.4,"ratingCount":626,"hasFreePlan":false,"paidPricesMonthly":[19,99],"minPaidPriceMonthly":19,"maxPaidPriceMonthly":99,"paidPlanCount":2,"pricingSummary":"$19–$99/mo","builtForShopify":false,"discoverySource":"category_live","opportunityScore":65,"scoreBreakdown":{"demandMonetization":29,"dissatisfactionSeverity":1,"developerNeglect":17,"veteranUrgency":18},"reviewMetrics":{"sampledNegReviews":36,"neg30d":0,"neg180d":1,"unrepliedCount":28,"unrepliedRatePct":77.8,"lastDevReplyDate":"2026-09-16","daysSinceLastDevReply":95,"veteranChurnCount":13,"veteranChurnRatePct":36.1,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Pricing Hike / Billing Shock","count":27,"sharePct":75},{"tag":"Missing Export / Core Feature","count":15,"sharePct":41.7},{"tag":"Unresponsive Support","count":14,"sharePct":38.9}],"painTagCounts":{"Pricing Hike / Billing Shock":27,"Broken After Theme Update":3,"Missing Export / Core Feature":15,"General Product Friction":3,"Unresponsive Support":14,"Buggy Sync / Integration":10,"Performance / Store Lag":1}},"mvpRecommendation":{"primaryPainDriver":"Pricing Hike / Billing Shock","suggestedEntryPriceMonthly":14,"pricingGapWindow":"Incumbent starts at $19/mo (up to $99/mo); sweet spot wedge at $14/mo flat.","mvpWedge":"Launch flat-rate \"$14/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"frenet-7","appName":"Frenet","appUrl":"https://apps.shopify.com/frenet-7","developerName":"Frenet","category":"Shipping","ratingValue":4.4,"ratingCount":109,"hasFreePlan":true,"paidPricesMonthly":[19,39,129],"minPaidPriceMonthly":19,"maxPaidPriceMonthly":129,"paidPlanCount":3,"pricingSummary":"Free plan + $19–$129/mo","builtForShopify":false,"discoverySource":"category_live","opportunityScore":62,"scoreBreakdown":{"demandMonetization":24,"dissatisfactionSeverity":2,"developerNeglect":21,"veteranUrgency":15},"reviewMetrics":{"sampledNegReviews":19,"neg30d":0,"neg180d":4,"unrepliedCount":14,"unrepliedRatePct":73.7,"lastDevReplyDate":"2025-03-19","daysSinceLastDevReply":641,"veteranChurnCount":6,"veteranChurnRatePct":31.6,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Unresponsive Support","count":8,"sharePct":42.1},{"tag":"Missing Export / Core Feature","count":7,"sharePct":36.8},{"tag":"Buggy Sync / Integration","count":5,"sharePct":26.3}],"painTagCounts":{"Pricing Hike / Billing Shock":3,"Buggy Sync / Integration":5,"Missing Export / Core Feature":7,"Unresponsive Support":8,"Performance / Store Lag":4,"General Product Friction":4,"Broken After Theme Update":1}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":14,"pricingGapWindow":"Incumbent starts at $19/mo (up to $129/mo); sweet spot wedge at $14/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"starshipit","appName":"Starshipit shipping automation","appUrl":"https://apps.shopify.com/starshipit","developerName":"Starshipit","category":"Shipping","ratingValue":4,"ratingCount":214,"hasFreePlan":false,"paidPricesMonthly":[35,100,140,385],"minPaidPriceMonthly":35,"maxPaidPriceMonthly":385,"paidPlanCount":4,"pricingSummary":"$35–$385/mo","builtForShopify":false,"discoverySource":"seed","opportunityScore":59,"scoreBreakdown":{"demandMonetization":26,"dissatisfactionSeverity":9,"developerNeglect":15,"veteranUrgency":9},"reviewMetrics":{"sampledNegReviews":31,"neg30d":0,"neg180d":3,"unrepliedCount":20,"unrepliedRatePct":64.5,"lastDevReplyDate":"2026-07-20","daysSinceLastDevReply":153,"veteranChurnCount":4,"veteranChurnRatePct":12.9,"abandonmentSignal":"HIGH_NEGLECT","topPainTags":[{"tag":"Unresponsive Support","count":21,"sharePct":67.7},{"tag":"Missing Export / Core Feature","count":17,"sharePct":54.8},{"tag":"Pricing Hike / Billing Shock","count":14,"sharePct":45.2}],"painTagCounts":{"Pricing Hike / Billing Shock":14,"Buggy Sync / Integration":13,"Missing Export / Core Feature":17,"Broken After Theme Update":6,"Unresponsive Support":21,"Performance / Store Lag":3,"General Product Friction":2}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":19,"pricingGapWindow":"Incumbent starts at $35/mo (up to $385/mo); sweet spot wedge at $19/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"shippo","appName":"Shippo ‑ Simplified Shipping","appUrl":"https://apps.shopify.com/shippo","developerName":"Shippo","category":"Shipping","ratingValue":4.3,"ratingCount":319,"hasFreePlan":true,"paidPricesMonthly":[19],"minPaidPriceMonthly":19,"maxPaidPriceMonthly":19,"paidPlanCount":1,"pricingSummary":"Free plan + $19/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":57,"scoreBreakdown":{"demandMonetization":22,"dissatisfactionSeverity":3,"developerNeglect":16,"veteranUrgency":16},"reviewMetrics":{"sampledNegReviews":50,"neg30d":0,"neg180d":2,"unrepliedCount":36,"unrepliedRatePct":72,"lastDevReplyDate":"2026-08-31","daysSinceLastDevReply":111,"veteranChurnCount":9,"veteranChurnRatePct":18,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":35,"sharePct":70},{"tag":"Unresponsive Support","count":33,"sharePct":66},{"tag":"Pricing Hike / Billing Shock","count":19,"sharePct":38}],"painTagCounts":{"Buggy Sync / Integration":35,"Missing Export / Core Feature":18,"Broken After Theme Update":9,"Unresponsive Support":33,"Pricing Hike / Billing Shock":19,"General Product Friction":2,"Performance / Store Lag":5}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":14,"pricingGapWindow":"Incumbent starts at $19/mo (up to $19/mo); sweet spot wedge at $14/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"ali-orders-by-fireapps","appName":"Zopi: AI AliExpress Dropship","appUrl":"https://apps.shopify.com/ali-orders-by-fireapps","developerName":"Zopi ⭐","category":"Dropshipping","ratingValue":4.4,"ratingCount":288,"hasFreePlan":true,"paidPricesMonthly":[19.9,49.9,199.9],"minPaidPriceMonthly":19.9,"maxPaidPriceMonthly":199.9,"paidPlanCount":3,"pricingSummary":"Free plan + $19.9–$199.9/mo","builtForShopify":true,"discoverySource":"seed","opportunityScore":56,"scoreBreakdown":{"demandMonetization":27,"dissatisfactionSeverity":1,"developerNeglect":16,"veteranUrgency":12},"reviewMetrics":{"sampledNegReviews":25,"neg30d":0,"neg180d":2,"unrepliedCount":18,"unrepliedRatePct":72,"lastDevReplyDate":"2026-09-22","daysSinceLastDevReply":89,"veteranChurnCount":5,"veteranChurnRatePct":20,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Buggy Sync / Integration","count":14,"sharePct":56},{"tag":"Unresponsive Support","count":11,"sharePct":44},{"tag":"Pricing Hike / Billing Shock","count":10,"sharePct":40}],"painTagCounts":{"Pricing Hike / Billing Shock":10,"Buggy Sync / Integration":14,"Unresponsive Support":11,"General Product Friction":5,"Broken After Theme Update":5,"Missing Export / Core Feature":10,"Performance / Store Lag":1}},"mvpRecommendation":{"primaryPainDriver":"Buggy Sync / Integration","suggestedEntryPriceMonthly":15,"pricingGapWindow":"Incumbent starts at $19.9/mo (up to $199.9/mo); sweet spot wedge at $15/mo flat.","mvpWedge":"Focus MVP on idempotent webhook sync + real-time retry queue + visible error audit log so merchants never lose orders silently."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"wiioerp","appName":"Wiio Dropshipping Fulfillment","appUrl":"https://apps.shopify.com/wiioerp","developerName":"Wiio Dropshipping","category":"Dropshipping","ratingValue":4.2,"ratingCount":61,"hasFreePlan":true,"paidPricesMonthly":[19.99,45.99],"minPaidPriceMonthly":19.99,"maxPaidPriceMonthly":45.99,"paidPlanCount":2,"pricingSummary":"Free plan + $19.99–$45.99/mo","builtForShopify":false,"discoverySource":"category_live","opportunityScore":54,"scoreBreakdown":{"demandMonetization":21,"dissatisfactionSeverity":4,"developerNeglect":23,"veteranUrgency":6},"reviewMetrics":{"sampledNegReviews":9,"neg30d":0,"neg180d":1,"unrepliedCount":8,"unrepliedRatePct":88.9,"lastDevReplyDate":"2021-10-05","daysSinceLastDevReply":1902,"veteranChurnCount":2,"veteranChurnRatePct":22.2,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Missing Export / Core Feature","count":6,"sharePct":66.7},{"tag":"Pricing Hike / Billing Shock","count":5,"sharePct":55.6},{"tag":"Unresponsive Support","count":4,"sharePct":44.4}],"painTagCounts":{"Pricing Hike / Billing Shock":5,"Buggy Sync / Integration":3,"Missing Export / Core Feature":6,"Unresponsive Support":4,"Broken After Theme Update":2,"Performance / Store Lag":2}},"mvpRecommendation":{"primaryPainDriver":"Missing Export / Core Feature","suggestedEntryPriceMonthly":15,"pricingGapWindow":"Incumbent starts at $19.99/mo (up to $45.99/mo); sweet spot wedge at $15/mo flat.","mvpWedge":"Ship clean 1-click CSV/API export + bulk rules engine right in the entry plan instead of paywalling basic data portability."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"aliexpress-dropshipping-master","appName":"Dropshipman: Easy Dropshipping","appUrl":"https://apps.shopify.com/aliexpress-dropshipping-master","developerName":"Dropshipman","category":"Dropshipping","ratingValue":4.4,"ratingCount":317,"hasFreePlan":true,"paidPricesMonthly":[19.9,79.9,299],"minPaidPriceMonthly":19.9,"maxPaidPriceMonthly":299,"paidPlanCount":3,"pricingSummary":"Free plan + $19.9–$299/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":53,"scoreBreakdown":{"demandMonetization":27,"dissatisfactionSeverity":1,"developerNeglect":15,"veteranUrgency":10},"reviewMetrics":{"sampledNegReviews":26,"neg30d":0,"neg180d":0,"unrepliedCount":17,"unrepliedRatePct":65.4,"lastDevReplyDate":"2026-06-29","daysSinceLastDevReply":174,"veteranChurnCount":4,"veteranChurnRatePct":15.4,"abandonmentSignal":"HIGH_NEGLECT","topPainTags":[{"tag":"Unresponsive Support","count":12,"sharePct":46.2},{"tag":"Buggy Sync / Integration","count":11,"sharePct":42.3},{"tag":"General Product Friction","count":8,"sharePct":30.8}],"painTagCounts":{"General Product Friction":8,"Pricing Hike / Billing Shock":8,"Unresponsive Support":12,"Buggy Sync / Integration":11,"Missing Export / Core Feature":7,"Performance / Store Lag":3,"Broken After Theme Update":4}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":15,"pricingGapWindow":"Incumbent starts at $19.9/mo (up to $299/mo); sweet spot wedge at $15/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"my-online-fashion-store","appName":"MY ONLINE FASHION STORE","appUrl":"https://apps.shopify.com/my-online-fashion-store","developerName":"ccwholesaleclothing","category":"Dropshipping","ratingValue":4.1,"ratingCount":97,"hasFreePlan":true,"paidPricesMonthly":[9,19,29],"minPaidPriceMonthly":9,"maxPaidPriceMonthly":29,"paidPlanCount":3,"pricingSummary":"Free plan + $9–$29/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":51,"scoreBreakdown":{"demandMonetization":19,"dissatisfactionSeverity":7,"developerNeglect":11,"veteranUrgency":14},"reviewMetrics":{"sampledNegReviews":12,"neg30d":0,"neg180d":3,"unrepliedCount":7,"unrepliedRatePct":58.3,"lastDevReplyDate":"2026-11-13","daysSinceLastDevReply":37,"veteranChurnCount":5,"veteranChurnRatePct":41.7,"abandonmentSignal":"HIGH_NEGLECT","topPainTags":[{"tag":"Pricing Hike / Billing Shock","count":8,"sharePct":66.7},{"tag":"Unresponsive Support","count":7,"sharePct":58.3},{"tag":"Buggy Sync / Integration","count":7,"sharePct":58.3}],"painTagCounts":{"Pricing Hike / Billing Shock":8,"Broken After Theme Update":5,"Unresponsive Support":7,"Buggy Sync / Integration":7,"Performance / Store Lag":1,"Missing Export / Core Feature":4,"General Product Friction":1}},"mvpRecommendation":{"primaryPainDriver":"Pricing Hike / Billing Shock","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent entry is $9/mo with usage/feature upsells up to $29/mo; undercut mid-tier bloat at $9/mo all-inclusive.","mvpWedge":"Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"locales-ai","appName":"Locales.ai: AI Translate ‑GPT5","appUrl":"https://apps.shopify.com/locales-ai","developerName":"AGI Forge Global, Inc.","category":"Currency and translation","ratingValue":4.4,"ratingCount":166,"hasFreePlan":true,"paidPricesMonthly":[9.99,29.99,89.99],"minPaidPriceMonthly":9.99,"maxPaidPriceMonthly":89.99,"paidPlanCount":3,"pricingSummary":"Free plan + $9.99–$89.99/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":47,"scoreBreakdown":{"demandMonetization":23,"dissatisfactionSeverity":1,"developerNeglect":17,"veteranUrgency":6},"reviewMetrics":{"sampledNegReviews":10,"neg30d":0,"neg180d":0,"unrepliedCount":8,"unrepliedRatePct":80,"lastDevReplyDate":"2026-09-24","daysSinceLastDevReply":87,"veteranChurnCount":2,"veteranChurnRatePct":20,"abandonmentSignal":"CRITICAL_ABANDONED","topPainTags":[{"tag":"Pricing Hike / Billing Shock","count":6,"sharePct":60},{"tag":"Unresponsive Support","count":4,"sharePct":40},{"tag":"Buggy Sync / Integration","count":3,"sharePct":30}],"painTagCounts":{"Pricing Hike / Billing Shock":6,"Broken After Theme Update":2,"Unresponsive Support":4,"Buggy Sync / Integration":3,"Missing Export / Core Feature":3,"Performance / Store Lag":1,"General Product Friction":3}},"mvpRecommendation":{"primaryPainDriver":"Pricing Hike / Billing Shock","suggestedEntryPriceMonthly":9,"pricingGapWindow":"Incumbent starts at $9.99/mo (up to $89.99/mo); sweet spot wedge at $9/mo flat.","mvpWedge":"Launch flat-rate \"$9/mo no-surprise-tier\" alternative with transparent order/usage caps & 1-click self-serve cancellation."},"scannedAt":"2026-12-20T09:52:21.307Z"},{"slug":"usadrop","appName":"USAdrop‑Dropshipping & POD","appUrl":"https://apps.shopify.com/usadrop","developerName":"USAdrop","category":"Dropshipping","ratingValue":3.9,"ratingCount":100,"hasFreePlan":true,"paidPricesMonthly":[29.99,45.99],"minPaidPriceMonthly":29.99,"maxPaidPriceMonthly":45.99,"paidPlanCount":2,"pricingSummary":"Free plan + $29.99–$45.99/mo","builtForShopify":true,"discoverySource":"category_live","opportunityScore":46,"scoreBreakdown":{"demandMonetization":22,"dissatisfactionSeverity":11,"developerNeglect":10,"veteranUrgency":3},"reviewMetrics":{"sampledNegReviews":13,"neg30d":1,"neg180d":2,"unrepliedCount":7,"unrepliedRatePct":53.8,"lastDevReplyDate":"2026-11-30","daysSinceLastDevReply":20,"veteranChurnCount":1,"veteranChurnRatePct":7.7,"abandonmentSignal":"HIGH_NEGLECT","topPainTags":[{"tag":"Unresponsive Support","count":8,"sharePct":61.5},{"tag":"Missing Export / Core Feature","count":6,"sharePct":46.2},{"tag":"Buggy Sync / Integration","count":5,"sharePct":38.5}],"painTagCounts":{"Unresponsive Support":8,"Missing Export / Core Feature":6,"Buggy Sync / Integration":5,"General Product Friction":3,"Pricing Hike / Billing Shock":4,"Performance / Store Lag":3,"Broken After Theme Update":2}},"mvpRecommendation":{"primaryPainDriver":"Unresponsive Support","suggestedEntryPriceMonthly":22,"pricingGapWindow":"Incumbent starts at $29.99/mo (up to $45.99/mo); sweet spot wedge at $22/mo flat.","mvpWedge":"Lead with \"4-hour founder live chat SLA + automated setup health-check\" as primary switching hook on Shopify App Store listing."},"scannedAt":"2026-12-20T09:52:21.307Z"}]}</script>
+  <script>
+    const RAW_JSON_URL = 'https://raw.githubusercontent.com/howardKung/shopify-app-store-growth-intel/main/output/shopify_gap_intelligence.json';
+    let reportPayload = JSON.parse(document.getElementById('embeddedGapData').textContent);
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function getFilteredApps() {
+      const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
+      const pain = document.getElementById('painFilter').value;
+      const abandon = document.getElementById('abandonFilter').value;
+      return (reportPayload.apps || []).filter((app) => {
+        if (abandon && app.reviewMetrics?.abandonmentSignal !== abandon) return false;
+        if (pain) {
+          const hasPain = (app.reviewMetrics?.topPainTags || []).some((t) => t.tag === pain);
+          if (!hasPain) return false;
+        }
+        if (!q) return true;
+        const hay = [
+          app.appName,
+          app.slug,
+          app.category,
+          app.developerName,
+          app.pricingSummary,
+          app.mvpRecommendation?.primaryPainDriver,
+          app.mvpRecommendation?.mvpWedge,
+        ].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function render() {
+      const apps = reportPayload.apps || [];
+      document.getElementById('kpiAppsCount').textContent = String(apps.length);
+      if (apps.length > 0) {
+        const avgUnrep = apps.reduce((acc, a) => acc + (a.reviewMetrics?.unrepliedRatePct || 0), 0) / apps.length;
+        document.getElementById('kpiAvgUnreplied').textContent = avgUnrep.toFixed(1) + '%';
+        const maxScore = Math.max(...apps.map((a) => a.opportunityScore || 0));
+        document.getElementById('kpiTopScore').textContent = maxScore + ' / 100';
+      }
+      if (reportPayload.generatedAt) {
+        document.getElementById('kpiLastScan').textContent = reportPayload.generatedAt.slice(0, 10) + ' UTC';
+      }
+
+      const filtered = getFilteredApps();
+      const tbody = document.getElementById('gapTableBody');
+      if (filtered.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:28px;color:var(--dim);">No apps match current filter criteria.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = filtered.map((app) => {
+        const rm = app.reviewMetrics || {};
+        const mvp = app.mvpRecommendation || {};
+        const pains = (rm.topPainTags || []).map((t) => `<span class="tag">${esc(t.tag)} (${esc(t.sharePct)}%)</span>`).join('');
+        return `
+          <tr>
+            <td class="num">
+              <span class="tag tag-score">${esc(app.opportunityScore)} / 100</span>
+              ${rm.abandonmentSignal === 'CRITICAL_ABANDONED' ? '<div style="margin-top:4px;"><span class="tag tag-crit">CRITICAL_ABANDONED</span></div>' : ''}
+            </td>
+            <td>
+              <a href="${esc(app.appUrl)}" target="_blank" rel="noopener" style="font-weight:600;color:var(--text);text-decoration:underline;">${esc(app.appName)} ↗</a>
+              <div class="mono" style="font-size:11.5px;color:var(--muted);margin-top:3px;">${esc(app.category)} · ${esc(app.pricingSummary)}</div>
+            </td>
+            <td class="num">
+              <strong>${esc(app.ratingValue)}★</strong>
+              <div style="font-size:11.5px;color:var(--muted);">${Number(app.ratingCount || 0).toLocaleString('en-US')} reviews</div>
+            </td>
+            <td class="num">
+              <strong style="color:var(--amber);">${esc(rm.unrepliedRatePct)}% unreplied</strong>
+              <div style="font-size:11.5px;color:var(--muted);">Veteran churn: ${esc(rm.veteranChurnRatePct)}% · Silent ${esc(rm.daysSinceLastDevReply)}d</div>
+            </td>
+            <td>${pains}</td>
+            <td>
+              <div class="num" style="font-weight:600;color:var(--emerald);">Entry Wedge: $${esc(mvp.suggestedEntryPriceMonthly)}/mo</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:2px;">${esc(mvp.mvpWedge)}</div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('searchBox').addEventListener('input', render);
+    document.getElementById('painFilter').addEventListener('change', render);
+    document.getElementById('abandonFilter').addEventListener('change', render);
+
+    document.getElementById('copyJsonBtn').addEventListener('click', async () => {
+      const data = JSON.stringify(getFilteredApps(), null, 2);
+      await navigator.clipboard.writeText(data);
+      document.getElementById('copyJsonBtn').textContent = 'Copied JSON!';
+      setTimeout(() => (document.getElementById('copyJsonBtn').textContent = 'Copy Filtered JSON'), 1800);
+    });
+
+    document.getElementById('copyCsvBtn').addEventListener('click', async () => {
+      const rows = getFilteredApps();
+      const hdr = ['slug','appName','category','pricingSummary','ratingValue','ratingCount','opportunityScore','unrepliedRatePct','veteranChurnRatePct','primaryPainDriver','suggestedEntryPriceMonthly','appUrl'];
+      const csv = [hdr.join(','), ...rows.map((a) => [
+        a.slug, a.appName, a.category, a.pricingSummary, a.ratingValue, a.ratingCount,
+        a.opportunityScore, a.reviewMetrics?.unrepliedRatePct, a.reviewMetrics?.veteranChurnRatePct,
+        a.mvpRecommendation?.primaryPainDriver, a.mvpRecommendation?.suggestedEntryPriceMonthly, a.appUrl
+      ].map((v) => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','))].join('\n');
+      await navigator.clipboard.writeText(csv);
+      document.getElementById('copyCsvBtn').textContent = 'Copied CSV!';
+      setTimeout(() => (document.getElementById('copyCsvBtn').textContent = 'Copy CSV'), 1800);
+    });
+
+    render();
+
+    fetch(RAW_JSON_URL, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((live) => {
+        if (Array.isArray(live?.apps) && live.apps.length > 0) {
+          reportPayload = live;
+          document.getElementById('syncStatus').textContent = 'SYNC: LIVE GITHUB RAW';
+          render();
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

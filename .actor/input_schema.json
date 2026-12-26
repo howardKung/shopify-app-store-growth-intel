@@ -1,0 +1,56 @@
+{
+  "title": "Shopify App Store Niche Gap & Review Pain Signals Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Scan Depth Mode",
+      "type": "string",
+      "description": "Choose 'sample' for rapid niche gap discovery (~12 qualifying apps) or 'top50' for deep ecosystem sweep.",
+      "enum": ["sample", "top50"],
+      "default": "sample",
+      "prefill": "sample"
+    },
+    "targetQualifyingApps": {
+      "title": "Max Qualifying Bleeding Apps",
+      "type": "integer",
+      "description": "Maximum number of qualifying monetized Shopify apps (paid monthly tier, >=30 ratings, <=4.4 stars) to extract.",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 12,
+      "prefill": 10
+    },
+    "maxReviewPages": {
+      "title": "1-2 Star Review Pages Inspected Per App",
+      "type": "integer",
+      "description": "Number of recent 1-star and 2-star review pages parsed strictly in-memory for abstract pain tags and developer reply neglect.",
+      "minimum": 1,
+      "maximum": 5,
+      "default": 2,
+      "prefill": 2
+    },
+    "minOpportunityScore": {
+      "title": "Minimum Opportunity Gap Score (0-100)",
+      "type": "integer",
+      "description": "Only emit and charge for apps scoring at or above this threshold (0-Charge Protection if 0 apps qualify).",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 55,
+      "prefill": 55
+    },
+    "categoryFilter": {
+      "title": "Category / Keyword Filter (Optional)",
+      "type": "string",
+      "description": "Optional case-insensitive filter matched against category, appName, or primaryPainDriver (e.g. 'Shipping', 'Sync', 'Chat').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "forceRefresh": {
+      "title": "Force Live Refresh",
+      "type": "boolean",
+      "description": "Bypass local checkpoint cache to fetch fresh live Shopify App Store telemetry.",
+      "default": true
+    }
+  },
+  "required": []
+}
